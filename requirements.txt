@@ -1,0 +1,19 @@
+# Recuperación, división de texto y flujo agéntico
+langchain==1.5.2
+langchain-text-splitters==1.2.0
+langchain-chroma==1.2.0
+langchain-ollama==1.2.0
+langgraph==1.2.25
+chromadb==1.5.9
+
+# Extracción de texto de PDF
+pypdf==7.3.0
+
+# API local, cliente HTTP e interfaz web
+fastapi==0.165.2
+uvicorn==0.56.0
+httpx==0.29.0
+streamlit==1.68.0
+
+# Pruebas y evaluación básica
+pytest==9.2.0
