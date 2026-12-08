@@ -4,7 +4,9 @@ Proyecto de portfolio para desarrollar un asistente local de consulta en españo
 
 ## Estado
 
-Fase 1 en curso. El repositorio incluye las dependencias del proyecto y el inventario del corpus. La simulación de pip resolvió las dependencias en Windows con Python 3.11. Quedan por preparar el entorno Conda del proyecto y comprobar la ejecución de Ollama desde Python. La indexación, el asistente y la interfaz corresponden a fases posteriores.
+Fase 1 completada. El entorno Conda `dora-rag` está preparado en Windows con Python 3.11. Desde Python, Ollama generó una frase en español con Qwen3-4B y devolvió un vector de 1024 dimensiones con Qwen3-Embedding-0.6B.
+
+Las pruebas pasaron en CPU con `num_gpu=0`. La carga inicial del modelo de embeddings en GPU agotó el tiempo de espera. Para la prueba de generación se usó el cliente Python de Ollama con la plantilla de Qwen explícita en el prompt. La indexación, el asistente y la interfaz corresponden a fases posteriores.
 
 ## Stack previsto
 
@@ -24,7 +26,7 @@ conda activate dora-rag
 python -m pip install -r requirements.txt
 ```
 
-Ollama se instala por separado en Windows. Las dependencias Python incluyen la integración que se comunicará con Ollama.
+Instala Ollama manualmente desde su página oficial para Windows. Las dependencias Python incluyen la integración que se comunica con la API local. [Descarga oficial de Ollama para Windows](https://ollama.com/download/windows)
 
 ## Corpus
 
