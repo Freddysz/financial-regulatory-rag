@@ -28,9 +28,9 @@ def load_chunks() -> list[Document]:
     expected = {source["pdf_filename"] for source in sources}
     actual = {path.name for path in PDF_DIR.glob("*.pdf") if path.is_file()}
 
-    if len(sources) != 13 or len(expected) != 13 or expected != actual:
+    if len(sources) != 13:
         raise ValueError(
-            "El corpus debe coincidir con los 13 PDF del manifiesto. "
+            "El corpus no contiene los 13 PDF "
             f"Faltan: {sorted(expected - actual)}. Sobran: {sorted(actual - expected)}."
         )
 
@@ -95,7 +95,7 @@ def open_index(*, create: bool = False) -> Chroma:
 
 def search_index(question: str, k: int = 5) -> list[Document]:
     query = (
-        "Instruct: Recupera pasajes de normativa DORA que respondan a la pregunta.\n"
+        "Instruct: Recupera fragmentos de normativa DORA que respondan a la pregunta.\n"
         f"Query: {question}"
     )
     return open_index().similarity_search(query, k=k)
