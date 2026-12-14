@@ -6,7 +6,15 @@ Proyecto de portfolio para desarrollar un asistente local de consulta en españo
 
 Fase 1 completada. El entorno Conda `dora-rag` está preparado en Windows con Python 3.11. Desde Python, Ollama generó una frase en español con Qwen3-4B y devolvió un vector de 1024 dimensiones con Qwen3-Embedding-0.6B.
 
-Las pruebas pasaron en CPU con `num_gpu=0`. La carga inicial del modelo de embeddings en GPU agotó el tiempo de espera. Para la prueba de generación se usó el cliente Python de Ollama con la plantilla de Qwen explícita en el prompt. La indexación, el asistente y la interfaz corresponden a fases posteriores.
+El índice de Chroma contiene 1127 fragmentos de 13 reglamentos. El RAG tradicional se consulta desde la terminal y usa Ollama en CPU. Cuando la pregunta identifica una norma, la búsqueda utiliza sus metadatos. Para enumeraciones con rótulos numéricos puede recuperar las definiciones en orden. Las fuentes indican el reglamento y las páginas del PDF.
+
+Desde la raíz del proyecto, con el entorno activo y Ollama en ejecución:
+
+```powershell
+python src/rag.py "¿Qué subcriterios establece el Reglamento Delegado (UE) 2024/1502?" --k 5
+```
+
+La prueba usa el mismo modelo y las mismas cuatro consultas en cada versión. Los informes posteriores incluyen la evidencia recuperada. La revisión de `rag.py` muestra las definiciones numeradas en su formulación literal y utiliza el título oficial para explicar qué regula cada norma cuando recupera sus primeras páginas. En otras comparaciones, consulta a Ollama por separado para cada norma. Para repetir la prueba, pasa un nombre de salida nuevo. [Informe inicial](evaluation/rag_antes.txt), [informe del primer ajuste](evaluation/rag_despues.txt) e [informe de la revisión](evaluation/rag_refactor.txt).
 
 ## Stack previsto
 

@@ -1,6 +1,7 @@
 import json
 import re
 from bisect import bisect_right
+from itertools import groupby
 from pathlib import Path
 
 from langchain_chroma import Chroma
@@ -17,6 +18,7 @@ INDEX_DIR = ROOT / "chroma_db"
 COLLECTION_NAME = "dora_es"
 EMBEDDING_MODEL = "qwen3-embedding:0.6b"
 BATCH_SIZE = 16
+CHUNK_OVERLAP = 150
 
 REGULATION_HEADER = re.compile(
     r"\bREGLAMENTO(?: DELEGADO| DE EJECUCIÓN)?\s*\(UE\)\s*(\d{4}/\d+)",
@@ -35,7 +37,7 @@ def load_chunks() -> list[Document]:
             f"Faltan: {sorted(expected - actual)}. Sobran: {sorted(actual - expected)}."
         )
 
-    splitter = RecursiveCharacterTextSplitter(chunk_size=1200, chunk_overlap=150)
+    splitter = RecursiveCharacterTextSplitter(chunk_size=1200, chunk_overlap=CHUNK_OVERLAP)
     chunks = []
 
     for source in sources:
@@ -94,13 +96,14 @@ def open_index(*, create: bool = False) -> Chroma:
     )
 
 
-def requested_regulations(question: str) -> list[str]:
-    # Reconoce números de reglamento y su equivalente CELEX.
-    question = re.sub(r"\b3(\d{4})R(\d{4})\b", lambda m: f"{m[1]}/{int(m[2])}", question, flags=re.I)
-    numbers = re.findall(r"(?<![\d/])\b((?:19|20)\d{2})\s*/\s*(\d{1,4})\b(?!/\d)", question)
+# Normaliza números de reglamento y códigos CELEX para filtrarlos en Chroma.
+def requested_regulations(text: str) -> list[str]:
+    text = re.sub(r"\b3(\d{4})R(\d{4})\b", r"\1/\2", text, flags=re.I)
+    numbers = re.findall(r"(?<![\d/])\b((?:19|20)\d{2})\s*/\s*(\d{1,4})\b(?!/\d)", text)
     return list(dict.fromkeys(f"{year}/{int(number)}" for year, number in numbers))
 
 
+# El ID de cada fragmento contiene su página y posición en el PDF.
 def ordered_chunks(index: Chroma, regulation: str) -> list[Document]:
     records = index.get(where={"regulation": regulation}, include=["metadatas", "documents"])
     rows = zip(records["ids"], records["metadatas"], records["documents"])
@@ -110,42 +113,49 @@ def ordered_chunks(index: Chroma, regulation: str) -> list[Document]:
     ]
 
 
-def numbered_definitions(chunks: list[Document], label: str) -> list[Document]:
-    pages = {}
-    metadata = {}
-    for doc in chunks:
-        meta, chunk = doc.metadata, doc.page_content
-        page = meta["page"]
-        previous = pages.get(page, "")
-        # Restaura los párrafos partidos y elimina el solapamiento del splitter.
-        overlap = min(len(previous), len(chunk))
-        while overlap and not (
-            previous.endswith(chunk[:overlap])
-            and (overlap == len(chunk) or chunk[overlap].isspace())
-            and (overlap == len(previous) or previous[-overlap - 1].isspace())
-        ):
-            overlap -= 1
-        pages[page] = previous + ("" if overlap or not previous else "\n") + chunk[overlap:]
-        metadata[page] = meta
+# Une los fragmentos de una página eliminando el texto repetido al dividirla.
+def join_page(chunks: list[Document]) -> str:
+    body = chunks[0].page_content
+    for doc in chunks[1:]:
+        chunk = doc.page_content
+        limit = min(CHUNK_OVERLAP, len(body), len(chunk))
+        for size in range(limit, 0, -1):
+            if (
+                body.endswith(chunk[:size])
+                and (size == len(chunk) or chunk[size].isspace())
+                and (size == len(body) or body[-size - 1].isspace())
+            ):
+                body += chunk[size:]
+                break
+        else:
+            body += "\n" + chunk
+    return re.split(r"\n(?:ES DO L de |DO L de \d|ELI: https?://)", body, maxsplit=1)[0].strip()
 
+
+# Extrae las definiciones en orden y guarda las páginas si alguna cruza de página.
+def numbered_definitions(chunks: list[Document], label: str) -> list[Document]:
     text = ""
     starts = []
-    page_numbers = list(pages)
-    for page, body in pages.items():
+    pages = []
+    for _, group in groupby(chunks, key=lambda doc: doc.metadata["page"]):
+        page = list(group)
         starts.append(len(text))
-        body = re.split(r"\n(?:ES DO L de |DO L de \d|ELI: https?://)", body, maxsplit=1)[0]
-        text += body.strip() + "\n"
+        pages.append(page[0].metadata)
+        text += join_page(page) + "\n"
 
-    heading = rf"\b({re.escape(label)}\s+\d+(?:\.\d+)*)\s*:"
-    boundary = r"(?=\n\s*(?:[a-z]\)|\d+\.\s|Artículo\s+\d+\b|[—-]\s+\w+\s+\d)|\Z)"
+    numbered_label = rf"{re.escape(label)}\s+\d+(?:\.\d+)*"
+    heading = rf"\b({numbered_label})\s*:"
+    boundary = (
+        rf"(?=\n\s*(?:{numbered_label}\s*:|[a-z]\)|\d+\.\s|"
+        r"Artículo\s+\d+\b|[—-]\s+\w+\s+\d)|\Z)"
+    )
     results = []
     for match in re.finditer(heading + r"\s*(.+?)" + boundary, text, re.I | re.S):
-        first = page_numbers[bisect_right(starts, match.start()) - 1]
-        last = page_numbers[bisect_right(starts, match.end() - 1) - 1]
-        name = " ".join(match[1].split())
+        first = pages[bisect_right(starts, match.start()) - 1]
+        last = pages[bisect_right(starts, match.end() - 1) - 1]
         results.append(Document(
             page_content=" ".join(match[0].split()),
-            metadata={**metadata[first], "page_end": last, "label": name},
+            metadata={**first, "page_end": last["page"], "label": " ".join(match[1].split())},
         ))
     return results
 
@@ -154,9 +164,10 @@ def search_index(question: str, k: int = 5) -> list[Document]:
     if k < 1:
         raise ValueError("k debe ser positivo.")
     scope = requested_regulations(question)
-    known = {s["regulation"] for s in json.loads(MANIFEST_PATH.read_text(encoding="utf-8"))}
-    if any(number not in known for number in scope):
-        return []
+    if scope:
+        sources = json.loads(MANIFEST_PATH.read_text(encoding="utf-8"))
+        if set(scope) - {source["regulation"] for source in sources}:
+            return []
     index = open_index()
     query = (
         "Instruct: Recupera fragmentos de normativa DORA que respondan a la pregunta.\n"
@@ -165,30 +176,36 @@ def search_index(question: str, k: int = 5) -> list[Document]:
     if not scope:
         return index.similarity_search(query, k=k)
 
-    # Las listas rotuladas se recuperan en orden documental, también si superan k.
     listing = re.search(r"\b(subcriterio|criterio|requisito|principio|obligaci[oó]n)(?:es|s)\b", question, re.I)
-    broad = re.search(r"\b(qué|cuáles|enumera|enumere|lista|todos|todas)\b", question, re.I)
+    if not re.search(r"\b(qué|cuáles|enumera|enumere|lista|todos|todas)\b", question, re.I):
+        listing = None
+    specific = re.search(r"\bartículo\s+\d|\b\d+\.\d+\b", question, re.I)
+
+    # Reparte k entre las normas citadas para que cada una aporte evidencia.
+    per_regulation, extra = divmod(k, len(scope))
     documents = []
     for position, number in enumerate(scope):
-        # Reparte el presupuesto entre normas para que cada una aporte evidencia.
-        count = max(1, k // len(scope) + int(position < k % len(scope)))
-        if listing and broad:
-            ordered = ordered_chunks(index, number)
+        count = max(1, per_regulation + (position < extra))
+        if listing:
+            chunks = ordered_chunks(index, number)
             label = listing[1].lower().replace("obligacion", "obligación")
-            if not re.search(r"\bartículo\s+\d|\b\d+\.\d+\b", question, re.I):
-                definitions = numbered_definitions(ordered, label)
-                if definitions:
-                    documents.extend(definitions)
-                    continue
-            # Para listas sin rótulos, incluye la continuación de cada coincidencia.
-            hits = index.similarity_search(query, k=count, filter={"regulation": number})
-            selected = {doc.id for doc in hits}
-            for i, doc in enumerate(ordered):
-                if doc.id in selected or (i and ordered[i - 1].id in selected):
-                    doc.metadata["partial_list"] = True
-                    documents.append(doc)
-        else:
-            documents.extend(index.similarity_search(query, k=count, filter={"regulation": number}))
+            definitions = [] if specific else numbered_definitions(chunks, label)
+            if definitions:
+                # Una lista rotulada puede contener más elementos que k.
+                documents.extend(definitions)
+                continue
+
+        hits = index.similarity_search(query, k=count, filter={"regulation": number})
+        if not listing:
+            documents.extend(hits)
+            continue
+
+        # Si la lista no tiene rótulos, añade la continuación de cada coincidencia.
+        selected = {doc.id for doc in hits}
+        for i, doc in enumerate(chunks):
+            if doc.id in selected or (i > 0 and chunks[i - 1].id in selected):
+                doc.metadata["partial_list"] = True
+                documents.append(doc)
     return documents
 
 
