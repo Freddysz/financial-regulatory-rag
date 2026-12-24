@@ -4,9 +4,9 @@ Proyecto de portfolio para desarrollar un asistente local de consulta en españo
 
 ## Estado
 
-Fase 1 completada. El entorno Conda `dora-rag` está preparado en Windows con Python 3.11. Desde Python, Ollama generó una frase en español con Qwen3-4B y devolvió un vector de 1024 dimensiones con Qwen3-Embedding-0.6B.
+El entorno Conda `dora-rag` está preparado en Windows con Python 3.11. Ollama ejecuta localmente el modelo de chat Qwen3-4B y el modelo de embeddings Qwen3-Embedding-0.6B. La fase de RAG tradicional está en evaluación.
 
-El índice de Chroma contiene 1127 fragmentos de 13 reglamentos. El RAG tradicional se consulta desde la terminal y usa Ollama en CPU. Cuando la pregunta identifica una norma, la búsqueda utiliza sus metadatos. Para enumeraciones con rótulos numéricos puede recuperar las definiciones en orden. Las fuentes indican el reglamento y las páginas del PDF.
+El índice de Chroma contiene 1127 fragmentos de 13 reglamentos. `ingest.py` utiliza `OllamaEmbeddings` y `rag.py` utiliza `ChatOllama`, ambos de `langchain-ollama`. Ollama sigue ejecutándose como servidor local. Cuando la pregunta incluye un número de reglamento, Chroma filtra por ese metadato. Si incluye varios, reparte los fragmentos solicitados entre ellos. El modelo recibe los fragmentos recuperados y devuelve una respuesta con los números de sus fuentes. La búsqueda de listas largas puede omitir elementos porque utiliza los primeros `k` fragmentos recuperados.
 
 Desde la raíz del proyecto, con el entorno activo y Ollama en ejecución:
 
@@ -14,12 +14,18 @@ Desde la raíz del proyecto, con el entorno activo y Ollama en ejecución:
 python src/rag.py "¿Qué subcriterios establece el Reglamento Delegado (UE) 2024/1502?" --k 5
 ```
 
-La prueba usa el mismo modelo y las mismas cuatro consultas en cada versión. Los informes posteriores incluyen la evidencia recuperada. La revisión de `rag.py` muestra las definiciones numeradas en su formulación literal y utiliza el título oficial para explicar qué regula cada norma cuando recupera sus primeras páginas. En otras comparaciones, consulta a Ollama por separado para cada norma. Para repetir la prueba, pasa un nombre de salida nuevo. [Informe inicial](evaluation/rag_antes.txt), [informe del primer ajuste](evaluation/rag_despues.txt) e [informe de la revisión](evaluation/rag_refactor.txt).
+La evaluación manual reúne doce preguntas, tres de cada tipo: puntual, enumeración, comparación y fuera del corpus. El informe muestra el texto recuperado, la respuesta generada, las fuentes citadas y una respuesta esperada aproximada basada en los reglamentos. La comparación debe revisar el contenido de cada respuesta y de cada cita. Para generar el informe desde la raíz del proyecto:
+
+```powershell
+python src/prueba_rag.py evaluation/rag_langchain.txt
+```
+
+El informe anterior a las mejoras de recuperación está en [rag_antes.txt](evaluation/rag_antes.txt). La versión actual aún requiere ejecutar y revisar las doce preguntas antes de dar por terminada esta fase.
 
 ## Stack previsto
 
 - Python 3.11 y Conda en Windows.
-- LangChain para dividir texto, recuperar fragmentos y consultar el modelo local. ChromaDB almacenará el índice y pypdf extraerá texto por página.
+- LangChain para dividir texto, recuperar fragmentos y consultar el modelo local. ChromaDB almacena el índice y pypdf extrae texto por página.
 - Ollama para ejecutar Qwen3-4B y Qwen3-Embedding-0.6B.
 - Streamlit para el chat local. FastAPI y Uvicorn para la API cuando se incorpore.
 - Pytest para comprobaciones básicas. LangGraph se incorporará después de probar el RAG tradicional.
