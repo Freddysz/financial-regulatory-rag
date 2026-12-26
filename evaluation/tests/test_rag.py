@@ -1,7 +1,11 @@
 """Compara manualmente doce respuestas del RAG con referencias del corpus DORA."""
 
 import argparse
+import sys
 from pathlib import Path
+
+# Permite ejecutar este archivo por ruta desde la raíz del proyecto.
+sys.path.insert(0, str(Path(__file__).resolve().parents[2] / "src"))
 
 from ingest import search_index
 from rag import CHAT_MODEL, answer_from_documents, page_reference
@@ -115,7 +119,10 @@ def main() -> None:
         print(f"Modelo: {CHAT_MODEL}\nk: {K}", file=report)
         for number, (kind, question, expected, regulations) in enumerate(CASES, start=1):
             print(f"[{number}/{len(CASES)}] {kind}", flush=True)
-            print(f"\nCaso {number}. {kind}\nPregunta: {question}", file=report, flush=True)
+            print('\n', file=report)
+            print('#'*150, file=report)
+            print(f"Caso {number}. {kind}\nPregunta: {question}", file=report, flush=True)
+            print('#'*150, file=report)
 
             documents = search_index(question, k=K)
             print("Evidencia recuperada:", file=report)
@@ -124,6 +131,7 @@ def main() -> None:
                 print(doc.page_content, file=report)
 
             answer, sources = answer_from_documents(question, documents)
+            print('\n', file=report)
             print(f"Respuesta del RAG: {answer}", file=report)
             print("Fuentes citadas por el RAG:", file=report)
             for doc in sources:

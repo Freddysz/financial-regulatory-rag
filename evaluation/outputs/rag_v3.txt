@@ -1,0 +1,975 @@
+Modelo: hf.co/Qwen/Qwen3-4B-GGUF:Q4_K_M
+k: 5
+
+
+######################################################################################################################################################
+Caso 1. Puntual
+Pregunta: Según el Reglamento (UE) 2022/2554, ¿en qué plazo se adopta y notifica la decisión sobre la solicitud voluntaria de designación de un proveedor TIC esencial?
+######################################################################################################################################################
+Evidencia recuperada:
+- 2022/2554, pág. 55. https://eur-lex.europa.eu/legal-content/ES/TXT/?uri=CELEX%3A32022R2554
+financieras basándose en la información recibida de las autoridades competentes.
+11. Los proveedores terceros de servicios de TIC que no estén incluidos en la lista a que se refiere el apartado 9 podrán 
+solicitar ser designados como esenciales de conformidad con el apartado 1, letra a).
+A efectos de lo dispuesto en el párrafo primero, el proveedor tercero de servicios de TIC presentará una solicitud motivada a 
+la ABE, la AEVM o la AESPJ que, a través del Comité Mixto, decidirán si lo designan o no como esencial de conformidad con 
+el apartado 1, letra a).
+La decisión a que se refiere el párrafo segundo se adoptará y notificará al proveedor tercero de servicios de TIC en un plazo 
+de seis meses a partir de la recepción de la solicitud.
+12. Las entidades financieras solo recurrirán a los servicios de un proveedor tercero de servicios de TIC establecido en 
+un tercer país y que haya sido designado como esencial de conformidad con el apartado 1, letra a), si este último ha 
+establecido una filial en la Unión en los 12 meses siguientes a la designación.
+13. El proveedor tercero esencial de servicios de TIC a que se refiere el apartado 12 notificará al supervisor principal
+- 2022/2554, pág. 55. https://eur-lex.europa.eu/legal-content/ES/TXT/?uri=CELEX%3A32022R2554
+Tras designar a un proveedor tercero de servicios de TIC como esencial, las Autoridades Europeas de Supervisión, a través 
+del Comité Mixto, notificarán al proveedor tercero de servicios de TIC dicha designación y la fecha de inicio a partir de la 
+cual será efectivamente objeto de actividades de supervisión. Dicha fecha de inicio no será posterior en más de un mes a la 
+notificación. El proveedor tercero de servicios de TIC notificará a las entidades financieras a las que presta servicios su 
+designación como esencial.
+6. Se otorgan a la Comisión los poderes para adoptar un acto delegado, de conformidad con el artículo 57, para 
+completar el presente Reglamento especificando con más detalle los criterios mencionados en el apartado 2 del presente 
+artículo, a más tardar el 17 de julio de 2024.
+7. La designación a que se refiere el apartado 1, letra a), no se utilizará hasta que la Comisión haya adoptado un acto 
+delegado de conformidad con el apartado 6.
+8. La designación a que se refiere el apartado 1, letra a), no se aplicará a:
+i) las entidades financieras que presten servicios de TIC a otras entidades financieras,
+- 2022/2554, pág. 64. https://eur-lex.europa.eu/legal-content/ES/TXT/?uri=CELEX%3A32022R2554
+proveedor tercero esencial de servicios de TIC.
+Artículo 41
+Armonización de las condiciones que permiten llevar a cabo las actividades de supervisión
+1. Las Autoridades Europeas de Supervisión, a través del Comité Mixto, elaborarán proyectos de normas técnicas de 
+regulación para especificar:
+a) la información que debe facilitar un proveedor tercero de servicios de TIC en la solicitud de inclusión voluntaria para ser 
+designado como esencial con arreglo al artículo 31, apartado 11;
+b) el contenido, la estructura y el formato de la información que los proveedores terceros de servicios de TIC deben 
+presentar, divulgar o notificar en virtud del artículo 35, apartado 1, incluida la plantilla para informar sobre los 
+acuerdos de subcontratación;
+c) los criterios para determinar la composición del equipo conjunto de examinadores, garantizando una participación 
+equilibrada de los miembros del personal de las Autoridades Europeas de Supervisión y de las autoridades competentes 
+pertinentes, así como su designación, tareas y modalidades de trabajo;
+d) los pormenores de la evaluación por las autoridades competentes de las medidas adoptadas por los proveedores terceros
+- 2022/2554, pág. 74. https://eur-lex.europa.eu/legal-content/ES/TXT/?uri=CELEX%3A32022R2554
+6. Los actos delegados adoptados en virtud del artículo 31, apartado 6, y del artículo 43, apartado 2, entrarán en vigor 
+únicamente si, en un plazo de tres meses a partir de su notificación al Parlamento Europeo y al Consejo, ninguna de estas 
+instituciones formula objeciones o si, antes del vencimiento de dicho plazo, ambas informan a la Comisión de que no las 
+formularán. El plazo se prorrogará tres meses a iniciativa del Parlamento Europeo o del Consejo.
+CAPÍTULO IX
+Disposiciones transitorias y finales
+Sección I
+Artículo 58
+Cláusula de revisión
+1. A más tardar el 17 de enero de 2028, la Comisión, previa consulta a las Autoridades Europeas de Supervisión y la 
+JERS, en su caso, llevará a cabo una revisión y presentará al Parlamento Europeo y al Consejo un informe, acompañado, en 
+su caso, de una propuesta legislativa. La revisión incluirá, como mínimo, lo siguiente:
+a) los criterios para la designación de proveedores terceros esenciales de servicios de TIC de conformidad con el 
+artículo 31, apartado 2;
+b) el carácter voluntario de la notificación de ciberamenazas importantes a que se refiere el artículo 19;
+- 2022/2554, pág. 56. https://eur-lex.europa.eu/legal-content/ES/TXT/?uri=CELEX%3A32022R2554
+recomendaciones formuladas en virtud del artículo 35, apartado 1, letra d), dirigidas a los proveedores terceros esenciales 
+de servicios de TIC.
+8. Los requisitos establecidos en la presente sección se entenderán sin perjuicio de la aplicación de la Directiva (UE) 
+2022/2555 y de otras normas de la Unión sobre supervisión aplicables a los proveedores de servicios de computación en 
+nube.
+9. Las Autoridades Europeas de Supervisión, a través del Comité Mixto y basándose en los trabajos preparatorios 
+realizados por el Foro de Supervisión, presentarán anualmente al Parlamento Europeo, al Consejo y a la Comisión un 
+informe sobre la aplicación de la presente sección.
+ES Diario Oficial de la Unión Europea L 333/56 27.12.2022
+
+
+
+Respuesta del RAG: La decisión se adopta y notifica dentro de un plazo de seis meses a partir de la recepción de la solicitud.
+Fuentes citadas por el RAG:
+- 2022/2554, pág. 55. https://eur-lex.europa.eu/legal-content/ES/TXT/?uri=CELEX%3A32022R2554
+Respuesta esperada aproximada: Seis meses desde la recepción de la solicitud, según el artículo 31.11.
+Reglamentos esperados: 2022/2554
+
+
+######################################################################################################################################################
+Caso 2. Puntual
+Pregunta: Según el Reglamento Delegado (UE) 2025/301, ¿cuándo debe presentarse la notificación inicial de un incidente grave relacionado con las TIC?
+######################################################################################################################################################
+Evidencia recuperada:
+- 2025/301, pág. 1. https://eur-lex.europa.eu/legal-content/ES/TXT/?uri=CELEX%3A32025R0301
+REGLAMENTO DELEGADO (UE) 2025/301 DE LA COMISIÓN 
+de 23 de octubre de 2024
+por el que se completa el Reglamento (UE) 2022/2554 del Parlamento Europeo y del Consejo en lo 
+que respecta a las normas técnicas de regulación que especifican el contenido y los plazos para la 
+notificación inicial y los informes intermedio y final sobre incidentes graves relacionados con las 
+TIC, así como el contenido de la notificación voluntaria de ciberamenazas importantes 
+(Texto pertinente a efectos del EEE) 
+LA COMISIÓN EUROPEA,
+Visto el Tratado de Funcionamiento de la Unión Europea,
+Visto el Reglamento (UE) 2022/2554 del Parlamento Europeo y del Consejo, de 14 de diciembre de 2022, sobre la 
+resiliencia operativa digital del sector financiero y por el que se modifican los Reglamentos (CE) n.o 1060/2009, (UE) 
+n.o 648/2012, (UE) n.o 600/2014, (UE) n.o 909/2014 y (UE) 2016/1011 (1), y en particular su artículo 20, párrafo tercero,
+Considerando lo siguiente:
+(1) A fin de garantizar la armonización y la simplificación de los requisitos de notificación de incidentes graves 
+relacionados con las TIC a que se refiere el artículo 19, apartado 4, del Reglamento (UE) 2022/2554, los plazos para
+- 2025/301, pág. 1. https://eur-lex.europa.eu/legal-content/ES/TXT/?uri=CELEX%3A32025R0301
+plazo para presentar la notificación inicial a que se refiere el artículo 19, apartado 4, letra a), del Reglamento 
+(UE) 2022/2554 debe ser lo más breve posible después de que un incidente relacionado con las TIC haya sido 
+clasificado como grave, permitiendo al mismo tiempo cierta flexibilidad, especialmente en el caso de los modelos de 
+negocio de servicios en los que, en particular, el tiempo no sea un factor primordial, siempre que las entidades 
+financieras necesiten más tiempo para gestionar el incidente relacionado con las TIC tras haber tenido conocimiento 
+de este.
+(3) Tras recibir la notificación inicial, las autoridades competentes deben recibir información más detallada sobre el 
+incidente relacionado con las TIC en el informe intermedio y toda la información pertinente en el informe final. La 
+información contenida en dichos informes debe permitir a las autoridades competentes evaluar en mayor medida el 
+incidente relacionado con las TIC, así como estudiar las medidas de supervisión que deseen adoptar.
+(4) Los plazos de notificación a que se refiere el artículo 20, párrafo primero, letra a), inciso ii), del Reglamento
+- 2025/301, pág. 3. https://eur-lex.europa.eu/legal-content/ES/TXT/?uri=CELEX%3A32025R0301
+Artículo 2
+Información específica que debe facilitarse en las notificaciones iniciales
+Las notificaciones iniciales a que se refiere el artículo 19, apartado 4, letra a), del Reglamento (UE) 2022/2554 contendrán 
+al menos toda la información específica siguiente:
+a) el código de referencia del incidente asignado por la entidad financiera;
+b) la fecha y la hora de detección del incidente y su clasificación con arreglo al artículo 8 del Reglamento Delegado de la 
+Comisión (UE) 2024/1772 (7);
+c) una descripción del incidente relacionado con las TIC;
+d) los criterios, establecidos en los artículos 1 a 8 del Reglamento Delegado (UE) 2024/1772, sobre cuya base la entidad 
+financiera clasificó el incidente relacionado con las TIC como grave;
+e) los Estados miembros afectados por el incidente relacionado con las TIC;
+f) información sobre cómo se descubrió el incidente relacionado con las TIC;
+g) cuando se disponga de ella, información sobre el origen del incidente relacionado con las TIC;
+h) información sobre si la entidad financiera ha activado un plan de continuidad de la actividad;
+- 2025/301, pág. 4. https://eur-lex.europa.eu/legal-content/ES/TXT/?uri=CELEX%3A32025R0301
+2. Cuando la entidad financiera no haya clasificado un incidente relacionado con las TIC como grave en un plazo de 
+veinticuatro horas a partir del momento en que haya tenido conocimiento de este, pero lo clasifique como grave en una 
+fase posterior, la entidad financiera presentará la notificación inicial en un plazo de cuatro horas a partir de la clasificación 
+del incidente relacionado con las TIC como incidente grave.
+3. Las entidades financieras que no puedan presentar la notificación inicial, el informe intermedio o el informe final en 
+los plazos establecidos en el apartado 1 informarán de ello a la autoridad competente sin demora indebida, pero a más 
+tardar en los plazos respectivos para la presentación de la notificación o el informe, y explicarán los motivos del retraso.
+4. Cuando el plazo para la presentación de una notificación inicial, un informe intermedio o un informe final coincida 
+con un fin de semana o un día festivo en el Estado miembro de la entidad financiera notificante, esta podrá presentarlos 
+antes del mediodía del siguiente día hábil.
+5. El apartado 4 no se aplicará a la presentación de una notificación inicial o un informe intermedio por parte de
+- 2025/301, pág. 1. https://eur-lex.europa.eu/legal-content/ES/TXT/?uri=CELEX%3A32025R0301
+relacionados con las TIC a que se refiere el artículo 19, apartado 4, del Reglamento (UE) 2022/2554, los plazos para 
+notificar dichos incidentes deben seguir un enfoque coherente para todos los tipos de entidades financieras. Por estas 
+razones, los plazos también deben seguir, en la mayor medida posible, un enfoque coherente con los requisitos 
+establecidos en la Directiva (UE) 2022/2555 del Parlamento Europeo y del Consejo (2) y, como mínimo, ser 
+equivalentes a ellos.
+(2) Para evitar imponer una carga de notificación indebida a las entidades financieras en el momento en que estén 
+gestionando el incidente relacionado con las TIC, el contenido de la notificación inicial debe limitarse a la 
+información más significativa. Para poder adoptar las medidas de supervisión adecuadas, las autoridades 
+competentes deben recibir información sobre los incidentes graves relacionados con las TIC lo antes posible, una 
+vez que la entidad financiera haya clasificado un incidente relacionado con las TIC como grave. Por consiguiente, el 
+plazo para presentar la notificación inicial a que se refiere el artículo 19, apartado 4, letra a), del Reglamento
+
+
+
+Respuesta del RAG: Según el Reglamento Delegado (UE) 2025/301, la notificación inicial de un incidente grave relacionado con las TIC debe presentarse lo más pronto posible después de su clasificación como grave. Sin embargo, si la entidad financiera no clasifica el incidente como grave dentro de los primeros 24 horas tras conocerlo, pero lo hace en una fase posterior, la notificación inicial debe realizarse dentro de un plazo de 4 horas a partir de dicha clasificación. Además, si el plazo coincide con un fin de semana o día festivo, puede presentarse antes del mediodía del siguiente día hábil.
+
+Estas normas se encuentran en el Reglamento Delegado (UE) 2025/301, específicamente en los párrafos mencionados.
+Fuentes citadas por el RAG:
+- 2025/301, pág. 1. https://eur-lex.europa.eu/legal-content/ES/TXT/?uri=CELEX%3A32025R0301
+- 2025/301, pág. 4. https://eur-lex.europa.eu/legal-content/ES/TXT/?uri=CELEX%3A32025R0301
+Respuesta esperada aproximada: Lo antes posible, en cuatro horas desde la clasificación como grave y, en general, como máximo 24 horas desde que se conoce el incidente. Artículo 5.1.a.
+Reglamentos esperados: 2025/301
+
+
+######################################################################################################################################################
+Caso 3. Puntual
+Pregunta: Según el Reglamento Delegado (UE) 2025/301, ¿cuál es el plazo para el informe intermedio sobre un incidente grave relacionado con las TIC?
+######################################################################################################################################################
+Evidencia recuperada:
+- 2025/301, pág. 1. https://eur-lex.europa.eu/legal-content/ES/TXT/?uri=CELEX%3A32025R0301
+REGLAMENTO DELEGADO (UE) 2025/301 DE LA COMISIÓN 
+de 23 de octubre de 2024
+por el que se completa el Reglamento (UE) 2022/2554 del Parlamento Europeo y del Consejo en lo 
+que respecta a las normas técnicas de regulación que especifican el contenido y los plazos para la 
+notificación inicial y los informes intermedio y final sobre incidentes graves relacionados con las 
+TIC, así como el contenido de la notificación voluntaria de ciberamenazas importantes 
+(Texto pertinente a efectos del EEE) 
+LA COMISIÓN EUROPEA,
+Visto el Tratado de Funcionamiento de la Unión Europea,
+Visto el Reglamento (UE) 2022/2554 del Parlamento Europeo y del Consejo, de 14 de diciembre de 2022, sobre la 
+resiliencia operativa digital del sector financiero y por el que se modifican los Reglamentos (CE) n.o 1060/2009, (UE) 
+n.o 648/2012, (UE) n.o 600/2014, (UE) n.o 909/2014 y (UE) 2016/1011 (1), y en particular su artículo 20, párrafo tercero,
+Considerando lo siguiente:
+(1) A fin de garantizar la armonización y la simplificación de los requisitos de notificación de incidentes graves 
+relacionados con las TIC a que se refiere el artículo 19, apartado 4, del Reglamento (UE) 2022/2554, los plazos para
+- 2025/301, pág. 4. https://eur-lex.europa.eu/legal-content/ES/TXT/?uri=CELEX%3A32025R0301
+artículo 19, apartado 4, letras a), b) y c), del Reglamento (UE) 2022/2554 dentro de los plazos siguientes:
+a) en el caso del informe inicial: lo antes posible, pero en cualquier caso, en un plazo de cuatro horas a partir de la 
+clasificación del incidente relacionado con las TIC como grave y a más tardar veinticuatro horas después del 
+momento en que la entidad financiera haya tenido conocimiento de dicho incidente;
+b) en el caso del informe intermedio: a más tardar en un plazo de setenta y dos horas a partir de la presentación de la 
+notificación inicial, incluso cuando la situación o la gestión del incidente no hayan cambiado con arreglo al 
+artículo 19, apartado 4, letra b), del Reglamento (UE) 2022/2554; las entidades financieras presentarán un informe 
+intermedio actualizado sin demora indebida y, en cualquier caso, cuando se hayan recuperado las actividades 
+regulares;
+c) en el caso del informe final: a más tardar un mes después de la presentación del informe intermedio o, cuando 
+proceda, del último informe intermedio actualizado.
+2. Cuando la entidad financiera no haya clasificado un incidente relacionado con las TIC como grave en un plazo de
+- 2025/301, pág. 1. https://eur-lex.europa.eu/legal-content/ES/TXT/?uri=CELEX%3A32025R0301
+plazo para presentar la notificación inicial a que se refiere el artículo 19, apartado 4, letra a), del Reglamento 
+(UE) 2022/2554 debe ser lo más breve posible después de que un incidente relacionado con las TIC haya sido 
+clasificado como grave, permitiendo al mismo tiempo cierta flexibilidad, especialmente en el caso de los modelos de 
+negocio de servicios en los que, en particular, el tiempo no sea un factor primordial, siempre que las entidades 
+financieras necesiten más tiempo para gestionar el incidente relacionado con las TIC tras haber tenido conocimiento 
+de este.
+(3) Tras recibir la notificación inicial, las autoridades competentes deben recibir información más detallada sobre el 
+incidente relacionado con las TIC en el informe intermedio y toda la información pertinente en el informe final. La 
+información contenida en dichos informes debe permitir a las autoridades competentes evaluar en mayor medida el 
+incidente relacionado con las TIC, así como estudiar las medidas de supervisión que deseen adoptar.
+(4) Los plazos de notificación a que se refiere el artículo 20, párrafo primero, letra a), inciso ii), del Reglamento
+- 2025/301, pág. 4. https://eur-lex.europa.eu/legal-content/ES/TXT/?uri=CELEX%3A32025R0301
+Artículo 4
+Información específica que debe facilitarse en los informes finales
+Los informes finales a que se refiere el artículo 19, apartado 4, letra c), del Reglamento (UE) 2022/2554 contendrán toda la 
+información específica siguiente:
+a) información sobre las causas subyacentes del incidente relacionado con las TIC;
+b) las fechas y las horas en que se resolvió el incidente relacionado con las TIC y se abordaron las causas subyacentes;
+c) información sobre la resolución del incidente relacionado con las TIC;
+d) cuando proceda, información pertinente para las autoridades de resolución;
+e) información sobre los costes y pérdidas directos e indirectos derivados del incidente relacionado con las TIC e 
+información sobre las recuperaciones financieras;
+f) cuando proceda, información sobre incidentes recurrentes relacionados con las TIC.
+Artículo 5
+Plazos para la notificación inicial y para los informes intermedio y final
+1. Las entidades financieras presentarán la notificación inicial y los informes intermedio y final a que se refiere el 
+artículo 19, apartado 4, letras a), b) y c), del Reglamento (UE) 2022/2554 dentro de los plazos siguientes:
+- 2025/301, pág. 3. https://eur-lex.europa.eu/legal-content/ES/TXT/?uri=CELEX%3A32025R0301
+h) información sobre si la entidad financiera ha activado un plan de continuidad de la actividad;
+i) cuando proceda, información sobre la reclasificación del incidente relacionado con las TIC de grave a no grave;
+j) cuando se disponga de ella, cualquier otra información pertinente.
+Artículo 3
+Información específica que debe facilitarse en los informes intermedios
+Los informes intermedios a que se refiere el artículo 19, apartado 4, letra b), del Reglamento (UE) 2022/2554 contendrán al 
+menos toda la información específica siguiente:
+a) cuando proceda, el código de referencia del incidente facilitado por la autoridad competente;
+b) la fecha y la hora en que se produjo el incidente relacionado con las TIC;
+c) cuando proceda, la fecha y la hora en que la entidad financiera haya recuperado sus actividades regulares;
+d) información sobre cómo se han cumplido los criterios establecidos en los artículos 1 a 8 del Reglamento Delegado 
+(UE) 2024/1772, sobre cuya base la entidad financiera clasificó el incidente relacionado con las TIC como grave;
+e) el tipo de incidente relacionado con las TIC;
+f) cuando proceda, las amenazas y las técnicas utilizadas por el agente de riesgo;
+
+
+
+Respuesta del RAG: El plazo para el informe intermedio es de setenta y dos horas a partir de la presentación de la notificación inicial.
+Fuentes citadas por el RAG:
+- 2025/301, pág. 4. https://eur-lex.europa.eu/legal-content/ES/TXT/?uri=CELEX%3A32025R0301
+Respuesta esperada aproximada: Como máximo 72 horas desde la presentación de la notificación inicial. Artículo 5.1.b.
+Reglamentos esperados: 2025/301
+
+
+######################################################################################################################################################
+Caso 4. Enumeración
+Pregunta: ¿Qué subcriterios establece el Reglamento Delegado (UE) 2024/1502?
+######################################################################################################################################################
+Evidencia recuperada:
+- 2024/1502, pág. 5. https://eur-lex.europa.eu/legal-content/ES/TXT/?uri=CELEX%3A32024R1502
+5. Al examinar el criterio establecido en el artículo 31, apartado 2, letra d), del Reglamento (UE) 2022/2554, y cuando 
+el proveedor tercero de servicios de TIC cumpla los subcriterios de la «fase 1» a que se refiere el apartado 1 del presente 
+artículo, las AES llevarán a cabo su evaluación a la luz del subcriterio de la segunda fase especificado en el artículo 31, 
+apartado 2, letra d), inciso i), del Reglamento (UE) 2022/2554.
+Artículo 6
+Fuentes de información para posibilitar la evaluación del carácter esencial
+1. Las AES utilizarán los datos facilitados por los registros de información a que se refiere el artículo 28, apartado 3, del 
+Reglamento (UE) 2022/2554 para evaluar los subcriterios enumerados en los artículos 2 a 5. Las AES podrán utilizar 
+también los datos adicionales de que dispongan procedentes de todas las fuentes de información para llevar a cabo la 
+evaluación del carácter esencial.
+2. Las AES tendrán en cuenta los datos más recientes de que dispongan durante el año al que se refiera la evaluación o, 
+en su caso, los que se hayan puesto a su disposición a más tardar el 31 de diciembre del año anterior a la evaluación del 
+carácter esencial.
+- 2024/1502, pág. 4. https://eur-lex.europa.eu/legal-content/ES/TXT/?uri=CELEX%3A32024R1502
+el artículo 2, apartado 1, letras g), h), i) o j), del Reglamento (UE) 2022/2554 y que las autoridades competentes 
+identifiquen como «sistémicas».
+4. Al examinar el criterio establecido en el artículo 31, apartado 2, letra b), del Reglamento (UE) 2022/2554, y cuando 
+el proveedor tercero de servicios de TIC cumpla los subcriterios de la «fase 1» a que se refiere el apartado 1 del presente 
+artículo, las AES llevarán a cabo su evaluación a la luz del siguiente subcriterio de la «fase 2»:
+— Subcriterio 2.3: las EISM u OEIS y otras entidades financieras incluidas en la evaluación de los subcriterios de la «fase 
+1» a que se refiere el apartado 1 del presente artículo, incluso cuando dichas EISM u OEIS presten servicios de 
+infraestructura financiera a otras entidades financieras que dependan de un servicio de TIC prestado por el mismo 
+proveedor tercero de servicios de TIC, son interdependientes.
+Artículo 4
+Carácter esencial o importancia de las funciones
+Al examinar el criterio establecido en el artículo 31, apartado 2, letra c), del Reglamento (UE) 2022/2554, las AES llevarán a 
+cabo su evaluación a la luz del siguiente subcriterio de la «fase 2»:
+- 2024/1502, pág. 1. https://eur-lex.europa.eu/legal-content/ES/TXT/?uri=CELEX%3A32024R1502
+REGLAMENTO DELEGADO (UE) 2024/1502 DE LA COMISIÓN 
+de 22 de febrero de 2024
+por el que se completa el Reglamento (UE) 2022/2554 del Parlamento Europeo y del Consejo 
+mediante la especificación de los criterios para la designación de proveedores terceros de servicios 
+de TIC como esenciales para las entidades financieras 
+(Texto pertinente a efectos del EEE) 
+LA COMISIÓN EUROPEA,
+Visto el Tratado de Funcionamiento de la Unión Europea,
+Visto el Reglamento (UE) 2022/2554 del Parlamento Europeo y del Consejo, de 14 de diciembre de 2022, sobre la 
+resiliencia operativa digital del sector financiero y por el que se modifican los Reglamentos (CE) n.o 1060/2009, (UE) 
+n.o 648/2012, (UE) n.o 600/2014, (UE) n.o 909/2014 y (UE) 2016/1011 (1) y, en particular, el artículo 31, apartado 6, del 
+citado Reglamento,
+Considerando lo siguiente:
+(1) A fin de evaluar si un proveedor tercero de servicios de TIC es esencial para las entidades financieras, y teniendo en 
+cuenta los criterios establecidos en el artículo 31, apartado 2, del Reglamento (UE) 2022/2554, las Autoridades 
+Europeas de Supervisión (AES) deben utilizar subcriterios en una evaluación en dos fases. Tomando en
+- 2024/1502, pág. 3. https://eur-lex.europa.eu/legal-content/ES/TXT/?uri=CELEX%3A32024R1502
+del artículo 2,apartado 1,del Reglamento (UE) 2022/2554
+a las que presta servicios de TIC el mismo proveedor tercero de servicios de TIC,
+cuando tales servicios apoyen funciones esenciales o importantes de las entidades financieras
+valor total de los activos de todas las entidades financieras de la UE
+de la categoría de entidades financieras pertinente del artículo 2,apartado 1,del Reglamento (UE) 2022/2554
+4. Se considerará que un proveedor tercero de servicios de TIC cumple los subcriterios de la «fase 1» a que se refiere el 
+apartado 1 cuando ambos porcentajes, calculados de conformidad con los apartados 2 y 3, representen, como mínimo, el 
+10 % del número total de al menos una categoría de entidades financieras de las establecidas en el artículo 2, apartado 1, 
+del Reglamento (UE) 2022/2554.
+5. Al examinar el criterio establecido en el artículo 31, apartado 2, letra a), del Reglamento (UE) 2022/2554, y cuando 
+el proveedor tercero de servicios de TIC cumpla los subcriterios de la «fase 1» a que se refiere el apartado 1 del presente 
+artículo, las AES llevarán a cabo su evaluación a la luz de los siguientes subcriterios de la «fase 2»:
+- 2024/1502, pág. 5. https://eur-lex.europa.eu/legal-content/ES/TXT/?uri=CELEX%3A32024R1502
+en su caso, los que se hayan puesto a su disposición a más tardar el 31 de diciembre del año anterior a la evaluación del 
+carácter esencial.
+DO L de 30.5.2024 ES 
+ELI: http://data.europa.eu/eli/reg_del/2024/1502/oj 5/6
+
+
+
+Respuesta del RAG: El Reglamento Delegado (UE) 2024/1502 establece subcriterios en dos fases para evaluar proveedores terceros de servicios de TIC. En la fase 1, los subcriterios se basan en porcentajes mínimos de participación de entidades financieras (fragmento [4]). En la fase 2, se incluyen subcriterios específicos como el 'subcriterio 2.3' que evalúa la interdependencia entre entidades financieras y proveedores terceros (fragmento [2]), así como otros subcriterios relacionados con la importancia de las funciones esenciales (fragmento [4]).
+Fuentes citadas por el RAG:
+- 2024/1502, pág. 1. https://eur-lex.europa.eu/legal-content/ES/TXT/?uri=CELEX%3A32024R1502
+- 2024/1502, pág. 3. https://eur-lex.europa.eu/legal-content/ES/TXT/?uri=CELEX%3A32024R1502
+- 2024/1502, pág. 4. https://eur-lex.europa.eu/legal-content/ES/TXT/?uri=CELEX%3A32024R1502
+Respuesta esperada aproximada: Diez subcriterios, del 1.1 al 1.4, del 2.1 al 2.3, el 3.1 y los 4.1 y 4.2. Tratan del alcance y el impacto sistémico del proveedor, la importancia e interdependencia de las entidades atendidas, la esencialidad del servicio y la disponibilidad de alternativas o la dificultad de migración.
+Reglamentos esperados: 2024/1502
+
+
+######################################################################################################################################################
+Caso 5. Enumeración
+Pregunta: ¿Cuáles son los cuatro criterios del artículo 31.2 del Reglamento (UE) 2022/2554 para designar un proveedor tercero de servicios de TIC como esencial?
+######################################################################################################################################################
+Evidencia recuperada:
+- 2022/2554, pág. 55. https://eur-lex.europa.eu/legal-content/ES/TXT/?uri=CELEX%3A32022R2554
+financieras basándose en la información recibida de las autoridades competentes.
+11. Los proveedores terceros de servicios de TIC que no estén incluidos en la lista a que se refiere el apartado 9 podrán 
+solicitar ser designados como esenciales de conformidad con el apartado 1, letra a).
+A efectos de lo dispuesto en el párrafo primero, el proveedor tercero de servicios de TIC presentará una solicitud motivada a 
+la ABE, la AEVM o la AESPJ que, a través del Comité Mixto, decidirán si lo designan o no como esencial de conformidad con 
+el apartado 1, letra a).
+La decisión a que se refiere el párrafo segundo se adoptará y notificará al proveedor tercero de servicios de TIC en un plazo 
+de seis meses a partir de la recepción de la solicitud.
+12. Las entidades financieras solo recurrirán a los servicios de un proveedor tercero de servicios de TIC establecido en 
+un tercer país y que haya sido designado como esencial de conformidad con el apartado 1, letra a), si este último ha 
+establecido una filial en la Unión en los 12 meses siguientes a la designación.
+13. El proveedor tercero esencial de servicios de TIC a que se refiere el apartado 12 notificará al supervisor principal
+- 2022/2554, pág. 64. https://eur-lex.europa.eu/legal-content/ES/TXT/?uri=CELEX%3A32022R2554
+proveedor tercero esencial de servicios de TIC.
+Artículo 41
+Armonización de las condiciones que permiten llevar a cabo las actividades de supervisión
+1. Las Autoridades Europeas de Supervisión, a través del Comité Mixto, elaborarán proyectos de normas técnicas de 
+regulación para especificar:
+a) la información que debe facilitar un proveedor tercero de servicios de TIC en la solicitud de inclusión voluntaria para ser 
+designado como esencial con arreglo al artículo 31, apartado 11;
+b) el contenido, la estructura y el formato de la información que los proveedores terceros de servicios de TIC deben 
+presentar, divulgar o notificar en virtud del artículo 35, apartado 1, incluida la plantilla para informar sobre los 
+acuerdos de subcontratación;
+c) los criterios para determinar la composición del equipo conjunto de examinadores, garantizando una participación 
+equilibrada de los miembros del personal de las Autoridades Europeas de Supervisión y de las autoridades competentes 
+pertinentes, así como su designación, tareas y modalidades de trabajo;
+d) los pormenores de la evaluación por las autoridades competentes de las medidas adoptadas por los proveedores terceros
+- 2022/2554, pág. 53. https://eur-lex.europa.eu/legal-content/ES/TXT/?uri=CELEX%3A32022R2554
+de regulación a que se refiere el párrafo primero de conformidad con los artículos 10 a 14 del Reglamento (UE) 
+n.o 1093/2010, los artículos 10 a 14 del Reglamento (UE) n.o 1094/2010 y los artículos 10 a 14 del Reglamento (UE) 
+n.o 1095/2010.
+Sección II
+Marco de supervisión de los proveedores terceros esenciales de servicios de TIC
+Artículo 31
+Designación de proveedores terceros esenciales de servicios de TIC
+1. Las Autoridades Europeas de Supervisión, a través del Comité Mixto y por recomendación del Foro de Supervisión 
+establecido en virtud del artículo 32, apartado 1, deberán:
+a) designar a los proveedores terceros de servicios de TIC que sean esenciales para las entidades financieras, tras una 
+evaluación que tenga en cuenta los criterios especificados en el apartado 2;
+ES Diario Oficial de la Unión Europea 27.12.2022 L 333/53
+- 2022/2554, pág. 56. https://eur-lex.europa.eu/legal-content/ES/TXT/?uri=CELEX%3A32022R2554
+recomendaciones formuladas en virtud del artículo 35, apartado 1, letra d), dirigidas a los proveedores terceros esenciales 
+de servicios de TIC.
+8. Los requisitos establecidos en la presente sección se entenderán sin perjuicio de la aplicación de la Directiva (UE) 
+2022/2555 y de otras normas de la Unión sobre supervisión aplicables a los proveedores de servicios de computación en 
+nube.
+9. Las Autoridades Europeas de Supervisión, a través del Comité Mixto y basándose en los trabajos preparatorios 
+realizados por el Foro de Supervisión, presentarán anualmente al Parlamento Europeo, al Consejo y a la Comisión un 
+informe sobre la aplicación de la presente sección.
+ES Diario Oficial de la Unión Europea L 333/56 27.12.2022
+- 2022/2554, pág. 26. https://eur-lex.europa.eu/legal-content/ES/TXT/?uri=CELEX%3A32022R2554
+prestación de asistencia técnica a través de actualizaciones de software o firmware por parte del proveedor de hardware y 
+excluidos los servicios telefónicos analógicos tradicionales;
+22) «función esencial o importante»: una función cuya perturbación afectaría significativamente al rendimiento financiero 
+de una entidad financiera o a la solidez o continuidad de sus servicios y actividades o cuya interrupción o ejecución 
+defectuosa o fallida afectaría significativamente al cumplimiento continuado de una entidad financiera con las 
+condiciones y obligaciones de su autorización, o con sus demás obligaciones con arreglo al Derecho aplicable en 
+materia de servicios financieros;
+23) «proveedor tercero esencial de servicios de TIC»: un proveedor tercero de servicios de TIC designado como esencial de 
+conformidad con el artículo 31;
+24) «proveedor tercero de servicios de TIC establecido en un tercer país»: un proveedor tercero de servicios de TIC que sea 
+una persona jurídica establecida en un tercer país que haya celebrado un acuerdo contractual con una entidad 
+financiera para la prestación de servicios de TIC;
+
+
+
+Respuesta del RAG: No encuentro evidencia suficiente en los fragmentos recuperados.
+Fuentes citadas por el RAG:
+Respuesta esperada aproximada: Impacto sistémico de un fallo, importancia sistémica de las entidades dependientes, dependencia respecto de funciones esenciales o importantes y grado de sustituibilidad del proveedor.
+Reglamentos esperados: 2022/2554
+
+
+######################################################################################################################################################
+Caso 6. Enumeración
+Pregunta: ¿Qué tres comunicaciones sobre un incidente grave relacionado con las TIC regula el artículo 5 del Reglamento Delegado (UE) 2025/301?
+######################################################################################################################################################
+Evidencia recuperada:
+- 2025/301, pág. 1. https://eur-lex.europa.eu/legal-content/ES/TXT/?uri=CELEX%3A32025R0301
+REGLAMENTO DELEGADO (UE) 2025/301 DE LA COMISIÓN 
+de 23 de octubre de 2024
+por el que se completa el Reglamento (UE) 2022/2554 del Parlamento Europeo y del Consejo en lo 
+que respecta a las normas técnicas de regulación que especifican el contenido y los plazos para la 
+notificación inicial y los informes intermedio y final sobre incidentes graves relacionados con las 
+TIC, así como el contenido de la notificación voluntaria de ciberamenazas importantes 
+(Texto pertinente a efectos del EEE) 
+LA COMISIÓN EUROPEA,
+Visto el Tratado de Funcionamiento de la Unión Europea,
+Visto el Reglamento (UE) 2022/2554 del Parlamento Europeo y del Consejo, de 14 de diciembre de 2022, sobre la 
+resiliencia operativa digital del sector financiero y por el que se modifican los Reglamentos (CE) n.o 1060/2009, (UE) 
+n.o 648/2012, (UE) n.o 600/2014, (UE) n.o 909/2014 y (UE) 2016/1011 (1), y en particular su artículo 20, párrafo tercero,
+Considerando lo siguiente:
+(1) A fin de garantizar la armonización y la simplificación de los requisitos de notificación de incidentes graves 
+relacionados con las TIC a que se refiere el artículo 19, apartado 4, del Reglamento (UE) 2022/2554, los plazos para
+- 2025/301, pág. 3. https://eur-lex.europa.eu/legal-content/ES/TXT/?uri=CELEX%3A32025R0301
+Artículo 2
+Información específica que debe facilitarse en las notificaciones iniciales
+Las notificaciones iniciales a que se refiere el artículo 19, apartado 4, letra a), del Reglamento (UE) 2022/2554 contendrán 
+al menos toda la información específica siguiente:
+a) el código de referencia del incidente asignado por la entidad financiera;
+b) la fecha y la hora de detección del incidente y su clasificación con arreglo al artículo 8 del Reglamento Delegado de la 
+Comisión (UE) 2024/1772 (7);
+c) una descripción del incidente relacionado con las TIC;
+d) los criterios, establecidos en los artículos 1 a 8 del Reglamento Delegado (UE) 2024/1772, sobre cuya base la entidad 
+financiera clasificó el incidente relacionado con las TIC como grave;
+e) los Estados miembros afectados por el incidente relacionado con las TIC;
+f) información sobre cómo se descubrió el incidente relacionado con las TIC;
+g) cuando se disponga de ella, información sobre el origen del incidente relacionado con las TIC;
+h) información sobre si la entidad financiera ha activado un plan de continuidad de la actividad;
+- 2025/301, pág. 3. https://eur-lex.europa.eu/legal-content/ES/TXT/?uri=CELEX%3A32025R0301
+clasificación de los incidentes relacionados con las TIC y las ciberamenazas, establecen umbrales de importancia relativa y especifican 
+la información detallada de las notificaciones de incidentes graves (DO L, 2024/1772, 25.6.2024, ELI: http://data.europa.eu/eli/ 
+reg_del/2024/1772/oj).
+- 2025/301, pág. 4. https://eur-lex.europa.eu/legal-content/ES/TXT/?uri=CELEX%3A32025R0301
+Artículo 4
+Información específica que debe facilitarse en los informes finales
+Los informes finales a que se refiere el artículo 19, apartado 4, letra c), del Reglamento (UE) 2022/2554 contendrán toda la 
+información específica siguiente:
+a) información sobre las causas subyacentes del incidente relacionado con las TIC;
+b) las fechas y las horas en que se resolvió el incidente relacionado con las TIC y se abordaron las causas subyacentes;
+c) información sobre la resolución del incidente relacionado con las TIC;
+d) cuando proceda, información pertinente para las autoridades de resolución;
+e) información sobre los costes y pérdidas directos e indirectos derivados del incidente relacionado con las TIC e 
+información sobre las recuperaciones financieras;
+f) cuando proceda, información sobre incidentes recurrentes relacionados con las TIC.
+Artículo 5
+Plazos para la notificación inicial y para los informes intermedio y final
+1. Las entidades financieras presentarán la notificación inicial y los informes intermedio y final a que se refiere el 
+artículo 19, apartado 4, letras a), b) y c), del Reglamento (UE) 2022/2554 dentro de los plazos siguientes:
+- 2025/301, pág. 1. https://eur-lex.europa.eu/legal-content/ES/TXT/?uri=CELEX%3A32025R0301
+plazo para presentar la notificación inicial a que se refiere el artículo 19, apartado 4, letra a), del Reglamento 
+(UE) 2022/2554 debe ser lo más breve posible después de que un incidente relacionado con las TIC haya sido 
+clasificado como grave, permitiendo al mismo tiempo cierta flexibilidad, especialmente en el caso de los modelos de 
+negocio de servicios en los que, en particular, el tiempo no sea un factor primordial, siempre que las entidades 
+financieras necesiten más tiempo para gestionar el incidente relacionado con las TIC tras haber tenido conocimiento 
+de este.
+(3) Tras recibir la notificación inicial, las autoridades competentes deben recibir información más detallada sobre el 
+incidente relacionado con las TIC en el informe intermedio y toda la información pertinente en el informe final. La 
+información contenida en dichos informes debe permitir a las autoridades competentes evaluar en mayor medida el 
+incidente relacionado con las TIC, así como estudiar las medidas de supervisión que deseen adoptar.
+(4) Los plazos de notificación a que se refiere el artículo 20, párrafo primero, letra a), inciso ii), del Reglamento
+
+
+
+Respuesta del RAG: El artículo 5 del Reglamento Delegado (UE) 2025/301 regula los plazos para la notificación inicial, el informe intermedio y el informe final sobre incidentes graves relacionados con las TIC. Estas tres comunicaciones están especificadas en el artículo 5, que establece los plazos para cada una de ellas.
+Fuentes citadas por el RAG:
+- 2025/301, pág. 4. https://eur-lex.europa.eu/legal-content/ES/TXT/?uri=CELEX%3A32025R0301
+Respuesta esperada aproximada: Notificación inicial, informe intermedio e informe final.
+Reglamentos esperados: 2025/301
+
+
+######################################################################################################################################################
+Caso 7. Comparación
+Pregunta: ¿Qué regula el Reglamento Delegado (UE) 2025/301 y qué regula el Reglamento de Ejecución (UE) 2025/302 respecto a la notificación de incidentes graves relacionados con las TIC?
+######################################################################################################################################################
+Evidencia recuperada:
+- 2025/301, pág. 1. https://eur-lex.europa.eu/legal-content/ES/TXT/?uri=CELEX%3A32025R0301
+REGLAMENTO DELEGADO (UE) 2025/301 DE LA COMISIÓN 
+de 23 de octubre de 2024
+por el que se completa el Reglamento (UE) 2022/2554 del Parlamento Europeo y del Consejo en lo 
+que respecta a las normas técnicas de regulación que especifican el contenido y los plazos para la 
+notificación inicial y los informes intermedio y final sobre incidentes graves relacionados con las 
+TIC, así como el contenido de la notificación voluntaria de ciberamenazas importantes 
+(Texto pertinente a efectos del EEE) 
+LA COMISIÓN EUROPEA,
+Visto el Tratado de Funcionamiento de la Unión Europea,
+Visto el Reglamento (UE) 2022/2554 del Parlamento Europeo y del Consejo, de 14 de diciembre de 2022, sobre la 
+resiliencia operativa digital del sector financiero y por el que se modifican los Reglamentos (CE) n.o 1060/2009, (UE) 
+n.o 648/2012, (UE) n.o 600/2014, (UE) n.o 909/2014 y (UE) 2016/1011 (1), y en particular su artículo 20, párrafo tercero,
+Considerando lo siguiente:
+(1) A fin de garantizar la armonización y la simplificación de los requisitos de notificación de incidentes graves 
+relacionados con las TIC a que se refiere el artículo 19, apartado 4, del Reglamento (UE) 2022/2554, los plazos para
+- 2025/301, pág. 3. https://eur-lex.europa.eu/legal-content/ES/TXT/?uri=CELEX%3A32025R0301
+Artículo 2
+Información específica que debe facilitarse en las notificaciones iniciales
+Las notificaciones iniciales a que se refiere el artículo 19, apartado 4, letra a), del Reglamento (UE) 2022/2554 contendrán 
+al menos toda la información específica siguiente:
+a) el código de referencia del incidente asignado por la entidad financiera;
+b) la fecha y la hora de detección del incidente y su clasificación con arreglo al artículo 8 del Reglamento Delegado de la 
+Comisión (UE) 2024/1772 (7);
+c) una descripción del incidente relacionado con las TIC;
+d) los criterios, establecidos en los artículos 1 a 8 del Reglamento Delegado (UE) 2024/1772, sobre cuya base la entidad 
+financiera clasificó el incidente relacionado con las TIC como grave;
+e) los Estados miembros afectados por el incidente relacionado con las TIC;
+f) información sobre cómo se descubrió el incidente relacionado con las TIC;
+g) cuando se disponga de ella, información sobre el origen del incidente relacionado con las TIC;
+h) información sobre si la entidad financiera ha activado un plan de continuidad de la actividad;
+- 2025/301, pág. 3. https://eur-lex.europa.eu/legal-content/ES/TXT/?uri=CELEX%3A32025R0301
+clasificación de los incidentes relacionados con las TIC y las ciberamenazas, establecen umbrales de importancia relativa y especifican 
+la información detallada de las notificaciones de incidentes graves (DO L, 2024/1772, 25.6.2024, ELI: http://data.europa.eu/eli/ 
+reg_del/2024/1772/oj).
+- 2025/302, pág. 1. https://eur-lex.europa.eu/legal-content/ES/TXT/?uri=CELEX%3A32025R0302
+la legitimidad de dicho tercero.
+Diario Oficial 
+de la Unión Europea 
+ES 
+Serie L 
+2025/302 20.2.2025
+ELI: http://data.europa.eu/eli/reg_impl/2025/302/oj 1/44
+(1) DO L 333 de 27.12.2022, p. 1, ELI: http://data.europa.eu/eli/reg/2022/2554/oj.
+(2) Reglamento Delegado (UE) 2024/1772 de la Comisión, de 13 de marzo de 2024, por el que se completa el Reglamento 
+(UE) 2022/2554 del Parlamento Europeo y del Consejo mediante normas técnicas de regulación que especifican los criterios para la 
+clasificación de los incidentes relacionados con las TIC y las ciberamenazas, establecen umbrales de importancia relativa y especifican 
+la información detallada de las notificaciones de incidentes graves (DO L, 2024/1772, 25.6.2024, ELI: http://data.europa.eu/eli/ 
+reg_del/2024/1772/oj).
+- 2025/302, pág. 3. https://eur-lex.europa.eu/legal-content/ES/TXT/?uri=CELEX%3A32025R0302
+Reglamento Delegado (UE) 2025/301.
+Artículo 3
+Incidentes relacionados con las TIC recurrentes
+Las entidades financieras que faciliten información sobre incidentes no graves relacionados con las TIC recurrentes que 
+cumplan acumulativamente las condiciones para un incidente grave relacionado con las TIC establecidas en el artículo 8, 
+apartado 2, del Reglamento Delegado (UE) 2024/1772 facilitarán dicha información de forma agregada.
+Artículo 4
+Uso de canales electrónicos seguros
+1. Las entidades financieras utilizarán los canales electrónicos seguros puestos a disposición por su autoridad 
+competente para presentar la notificación inicial y los informes intermedio y final.
+2. Las entidades financieras que no puedan utilizar los canales electrónicos seguros puestos a disposición por su 
+autoridad competente informarán a esta sobre un incidente grave relacionado con las TIC por otros medios seguros, de 
+acuerdo con la autoridad competente. Si así lo exige dicha autoridad, las entidades financieras volverán a presentar la 
+notificación inicial, o el informe intermedio o final, a través del canal electrónico seguro puesto a disposición una vez que 
+puedan hacerlo.
+DO L de 20.2.2025 ES
+
+
+
+Respuesta del RAG: El Reglamento Delegado (UE) 2025/301 regula el contenido y los plazos para la notificación inicial y los informes intermedio y final sobre incidentes graves relacionados con las TIC, así como el contenido de la notificación voluntaria de ciberamenazas importantes, complementando el Reglamento (UE) 2022/2554. El Reglamento de Ejecución (UE) 2025/302 establece normas técnicas de ejecución para la aplicación del Reglamento (UE) 2022/2554, especificando los formularios, plantillas y procedimientos normalizados que deberán aplicar las entidades financieras para informar de incidentes graves relacionados con las TIC y notificar ciberamenazas importantes. Ambos regulan aspectos técnicos de la notificación, pero el primero detalla el contenido de las notificaciones y el segundo establece los procedimientos normalizados.
+Fuentes citadas por el RAG:
+- 2025/301, pág. 1. https://eur-lex.europa.eu/legal-content/ES/TXT/?uri=CELEX%3A32025R0301
+- 2025/302, pág. 1. https://eur-lex.europa.eu/legal-content/ES/TXT/?uri=CELEX%3A32025R0302
+- 2025/302, pág. 3. https://eur-lex.europa.eu/legal-content/ES/TXT/?uri=CELEX%3A32025R0302
+Respuesta esperada aproximada: 2025/301 especifica contenido y plazos de la notificación inicial y los informes intermedio y final. 2025/302 establece formularios, plantillas y procedimientos normalizados para informar.
+Reglamentos esperados: 2025/301 y 2025/302
+
+
+######################################################################################################################################################
+Caso 8. Comparación
+Pregunta: ¿Qué regula el Reglamento Delegado (UE) 2024/1502 y qué regula el Reglamento Delegado (UE) 2024/1505 sobre los proveedores terceros esenciales de servicios de TIC?
+######################################################################################################################################################
+Evidencia recuperada:
+- 2024/1502, pág. 1. https://eur-lex.europa.eu/legal-content/ES/TXT/?uri=CELEX%3A32024R1502
+REGLAMENTO DELEGADO (UE) 2024/1502 DE LA COMISIÓN 
+de 22 de febrero de 2024
+por el que se completa el Reglamento (UE) 2022/2554 del Parlamento Europeo y del Consejo 
+mediante la especificación de los criterios para la designación de proveedores terceros de servicios 
+de TIC como esenciales para las entidades financieras 
+(Texto pertinente a efectos del EEE) 
+LA COMISIÓN EUROPEA,
+Visto el Tratado de Funcionamiento de la Unión Europea,
+Visto el Reglamento (UE) 2022/2554 del Parlamento Europeo y del Consejo, de 14 de diciembre de 2022, sobre la 
+resiliencia operativa digital del sector financiero y por el que se modifican los Reglamentos (CE) n.o 1060/2009, (UE) 
+n.o 648/2012, (UE) n.o 600/2014, (UE) n.o 909/2014 y (UE) 2016/1011 (1) y, en particular, el artículo 31, apartado 6, del 
+citado Reglamento,
+Considerando lo siguiente:
+(1) A fin de evaluar si un proveedor tercero de servicios de TIC es esencial para las entidades financieras, y teniendo en 
+cuenta los criterios establecidos en el artículo 31, apartado 2, del Reglamento (UE) 2022/2554, las Autoridades 
+Europeas de Supervisión (AES) deben utilizar subcriterios en una evaluación en dos fases. Tomando en
+- 2024/1502, pág. 2. https://eur-lex.europa.eu/legal-content/ES/TXT/?uri=CELEX%3A32024R1502
+d) del artículo 31, apartado 2, del Reglamento (UE) 2022/2554.
+2. Una vez finalizado el plazo para la presentación de la declaración motivada a que se refiere el artículo 31, apartado 5, 
+párrafo primero, del Reglamento (UE) 2022/2554, las AES, a través del Comité Mixto y previa recomendación del Foro de 
+Supervisión, designarán a un proveedor tercero de servicios de TIC como esencial para las entidades financieras si cumple 
+todos los subcriterios de la «fase 1» a que se refiere el apartado 1, letra a), y tras un resultado positivo de la evaluación 
+realizada en relación con los subcriterios de la «fase 2» a que se refiere el apartado 1, letra b).
+Artículo 2
+Impacto sistémico de los proveedores terceros de servicios de TIC en la estabilidad, la continuidad o la calidad de 
+la prestación de servicios financieros
+1. Al examinar el criterio establecido en el artículo 31, apartado 2, letra a), del Reglamento (UE) 2022/2554, las AES 
+evaluarán si el proveedor tercero de servicios de TIC cumple los siguientes subcriterios de la «fase 1»:
+a) Subcriterio 1.1: porcentaje del número de entidades financieras, desglosadas por categorías de entidades financieras
+- 2024/1502, pág. 3. https://eur-lex.europa.eu/legal-content/ES/TXT/?uri=CELEX%3A32024R1502
+del artículo 2,apartado 1,del Reglamento (UE) 2022/2554
+a las que presta servicios de TIC el mismo proveedor tercero de servicios de TIC,
+cuando tales servicios apoyen funciones esenciales o importantes de las entidades financieras
+valor total de los activos de todas las entidades financieras de la UE
+de la categoría de entidades financieras pertinente del artículo 2,apartado 1,del Reglamento (UE) 2022/2554
+4. Se considerará que un proveedor tercero de servicios de TIC cumple los subcriterios de la «fase 1» a que se refiere el 
+apartado 1 cuando ambos porcentajes, calculados de conformidad con los apartados 2 y 3, representen, como mínimo, el 
+10 % del número total de al menos una categoría de entidades financieras de las establecidas en el artículo 2, apartado 1, 
+del Reglamento (UE) 2022/2554.
+5. Al examinar el criterio establecido en el artículo 31, apartado 2, letra a), del Reglamento (UE) 2022/2554, y cuando 
+el proveedor tercero de servicios de TIC cumpla los subcriterios de la «fase 1» a que se refiere el apartado 1 del presente 
+artículo, las AES llevarán a cabo su evaluación a la luz de los siguientes subcriterios de la «fase 2»:
+- 2024/1505, pág. 1. https://eur-lex.europa.eu/legal-content/ES/TXT/?uri=CELEX%3A32024R1505
+REGLAMENTO DELEGADO (UE) 2024/1505 DE LA COMISIÓN 
+de 22 de febrero de 2024
+por el que se completa el Reglamento (UE) 2022/2554 del Parlamento Europeo y del Consejo 
+mediante la determinación del importe de las tasas de supervisión que debe cobrar el supervisor 
+principal a los proveedores terceros esenciales de servicios de TIC y las modalidades de pago de 
+dichas tasas 
+(Texto pertinente a efectos del EEE) 
+LA COMISIÓN EUROPEA,
+Visto el Tratado de Funcionamiento de la Unión Europea,
+Visto el Reglamento (UE) 2022/2554 del Parlamento Europeo y del Consejo, de 14 de diciembre de 2022, sobre la 
+resiliencia operativa digital del sector financiero y por el que se modifican los Reglamentos (CE) n.o 1060/2009, (UE) 
+n.o 648/2012, (UE) n.o 600/2014, (UE) n.o 909/2014 y (UE) 2016/1011 (1) y, en particular, el artículo 43, apartado 2, del 
+citado Reglamento,
+Considerando lo siguiente:
+(1) Se debe establecer una tasa anual de supervisión que cubra plenamente los gastos necesarios del supervisor principal 
+y de las demás Autoridades Europeas de Supervisión cuando lleven a cabo tareas de supervisión en el contexto del
+- 2024/1505, pág. 3. https://eur-lex.europa.eu/legal-content/ES/TXT/?uri=CELEX%3A32024R1505
+de servicios de TIC de que se trate en el año ðn – 2Þ
+Volumen de negocios aplicable de todos los proveedores terceros esenciales
+de servicios de TIC en el año ðn – 2Þ
+3. El proveedor tercero esencial de servicios de TIC no pagará en ningún caso una tasa de supervisión anual inferior a 
+50 000 EUR.
+Artículo 4
+Tasas de supervisión en el año de designación y solicitudes de participación voluntaria
+1. No obstante lo dispuesto en el artículo 3, en el caso de la primera lista publicada de proveedores terceros esenciales 
+de servicios de TIC designados de conformidad con el artículo 31, apartado 9, del Reglamento (UE) 2022/2554, las tasas 
+de supervisión se repartirán a partes iguales entre los proveedores terceros esenciales de servicios de TIC designados. La 
+tasa que se cobrará a cada proveedor tercero esencial de servicios de TIC se calculará dividiendo el gasto total estimado de 
+los supervisores principales por el número de proveedores terceros esenciales de servicios de TIC designados.
+DO L de 30.5.2024 ES 
+ELI: http://data.europa.eu/eli/reg_del/2024/1505/oj 3/4
+
+
+
+Respuesta del RAG: El Reglamento Delegado (UE) 2024/1502 regula los criterios para la designación de proveedores terceros de servicios de TIC como esenciales para las entidades financieras, estableciendo una evaluación en dos fases. El Reglamento Delegado (UE) 2024/1505 regula el importe de las tasas de supervisión que debe cobrar el supervisor principal a los proveedores terceros esenciales de servicios de TIC y las modalidades de pago de dichas tasas.
+Fuentes citadas por el RAG:
+- 2024/1502, pág. 1. https://eur-lex.europa.eu/legal-content/ES/TXT/?uri=CELEX%3A32024R1502
+- 2024/1502, pág. 2. https://eur-lex.europa.eu/legal-content/ES/TXT/?uri=CELEX%3A32024R1502
+- 2024/1502, pág. 3. https://eur-lex.europa.eu/legal-content/ES/TXT/?uri=CELEX%3A32024R1502
+- 2024/1505, pág. 1. https://eur-lex.europa.eu/legal-content/ES/TXT/?uri=CELEX%3A32024R1505
+- 2024/1505, pág. 3. https://eur-lex.europa.eu/legal-content/ES/TXT/?uri=CELEX%3A32024R1505
+Respuesta esperada aproximada: 2024/1502 desarrolla los criterios para designarlos como esenciales. 2024/1505 determina las tasas de supervisión y sus modalidades de pago.
+Reglamentos esperados: 2024/1502 y 2024/1505
+
+
+######################################################################################################################################################
+Caso 9. Comparación
+Pregunta: ¿En qué se diferencian el Reglamento Delegado (UE) 2024/1772 y el Reglamento Delegado (UE) 2025/301 en materia de incidentes TIC?
+######################################################################################################################################################
+Evidencia recuperada:
+- 2024/1772, pág. 1. https://eur-lex.europa.eu/legal-content/ES/TXT/?uri=CELEX%3A32024R1772
+REGLAMENTO DELEGADO (UE) 2024/1772 DE LA COMISIÓN 
+de 13 de marzo de 2024
+por el que se completa el Reglamento (UE) 2022/2554 del Parlamento Europeo y del Consejo 
+mediante normas técnicas de regulación que especifican los criterios para la clasificación de los 
+incidentes relacionados con las TIC y las ciberamenazas, establecen umbrales de importancia relativa 
+y especifican la información detallada de las notificaciones de incidentes graves 
+(Texto pertinente a efectos del EEE) 
+LA COMISIÓN EUROPEA,
+Visto el Tratado de Funcionamiento de la Unión Europea,
+Visto el Reglamento (UE) 2022/2554 del Parlamento Europeo y del Consejo, de 14 de diciembre de 2022, sobre la 
+resiliencia operativa digital del sector financiero y por el que se modifican los Reglamentos (CE) n.o 1060/2009, (UE) 
+n.o 648/2012, (UE) n.o 600/2014, (UE) n.o 909/2014 y (UE) 2016/1011 (1), y en particular su artículo 18, apartado 4, 
+párrafo tercero,
+Considerando lo siguiente:
+(1) El Reglamento (UE) 2022/2554 tiene por objeto armonizar y racionalizar los requisitos de notificación para los 
+incidentes relacionados con las TIC y los incidentes operativos o de seguridad relacionados con los pagos que
+- 2024/1772, pág. 2. https://eur-lex.europa.eu/legal-content/ES/TXT/?uri=CELEX%3A32024R1772
+incidentes graves a algunos criterios estrechamente relacionados con las definiciones de «incidente relacionado con 
+las TIC» y de «incidente grave relacionado con las TIC» establecidas en el artículo 3, puntos 8 y 10, del Reglamento 
+(UE) 2022/2554.
+(9) Con el fin de garantizar que las notificaciones y los informes relacionados con incidentes graves recibidos por las 
+autoridades competentes con arreglo al artículo 19, apartado 1, del Reglamento (UE) 2022/2554 sean útiles tanto a 
+efectos de supervisión como para la prevención de contagios en el conjunto del sector financiero, los umbrales de 
+importancia relativa deben permitir reflejar los incidentes graves, centrándose, entre otras cosas, en los efectos en 
+los servicios esenciales específicos de la entidad, los umbrales absolutos y relativos específicos de clientes o 
+contrapartes financieras, las transacciones que indiquen consecuencias importantes para la entidad financiera y la 
+importancia de los efectos en otros Estados miembros.
+(10) Los incidentes que afecten a servicios de TIC o a redes y sistemas de información que sustenten funciones esenciales
+- 2024/1772, pág. 7. https://eur-lex.europa.eu/legal-content/ES/TXT/?uri=CELEX%3A32024R1772
+a) cuando la duración del incidente sea superior a 24 horas;
+DO L de 25.6.2024 ES 
+ELI: http://data.europa.eu/eli/reg_del/2024/1772/oj 7/9
+- 2025/301, pág. 1. https://eur-lex.europa.eu/legal-content/ES/TXT/?uri=CELEX%3A32025R0301
+REGLAMENTO DELEGADO (UE) 2025/301 DE LA COMISIÓN 
+de 23 de octubre de 2024
+por el que se completa el Reglamento (UE) 2022/2554 del Parlamento Europeo y del Consejo en lo 
+que respecta a las normas técnicas de regulación que especifican el contenido y los plazos para la 
+notificación inicial y los informes intermedio y final sobre incidentes graves relacionados con las 
+TIC, así como el contenido de la notificación voluntaria de ciberamenazas importantes 
+(Texto pertinente a efectos del EEE) 
+LA COMISIÓN EUROPEA,
+Visto el Tratado de Funcionamiento de la Unión Europea,
+Visto el Reglamento (UE) 2022/2554 del Parlamento Europeo y del Consejo, de 14 de diciembre de 2022, sobre la 
+resiliencia operativa digital del sector financiero y por el que se modifican los Reglamentos (CE) n.o 1060/2009, (UE) 
+n.o 648/2012, (UE) n.o 600/2014, (UE) n.o 909/2014 y (UE) 2016/1011 (1), y en particular su artículo 20, párrafo tercero,
+Considerando lo siguiente:
+(1) A fin de garantizar la armonización y la simplificación de los requisitos de notificación de incidentes graves 
+relacionados con las TIC a que se refiere el artículo 19, apartado 4, del Reglamento (UE) 2022/2554, los plazos para
+- 2025/301, pág. 3. https://eur-lex.europa.eu/legal-content/ES/TXT/?uri=CELEX%3A32025R0301
+e) el tipo de incidente relacionado con las TIC;
+f) cuando proceda, las amenazas y las técnicas utilizadas por el agente de riesgo;
+g) las áreas funcionales y los procesos empresariales afectados;
+h) los componentes de la infraestructura afectados que apoyan los procesos empresariales;
+i) las repercusiones en los intereses financieros de los clientes;
+j) información sobre la notificación del incidente relacionado con las TIC a otras autoridades;
+k) las acciones o medidas temporales emprendidas o previstas por parte de la entidad financiera para recuperarse del 
+incidente relacionado con las TIC;
+l) cuando proceda, información sobre los indicadores de compromiso.
+DO L de 20.2.2025 ES 
+ELI: http://data.europa.eu/eli/reg_del/2025/301/oj 3/5
+(7) Reglamento Delegado (UE) 2024/1772 de la Comisión, de 13 de marzo de 2024, por el que se completa el Reglamento 
+(UE) 2022/2554 del Parlamento Europeo y del Consejo mediante normas técnicas de regulación que especifican los criterios para la 
+clasificación de los incidentes relacionados con las TIC y las ciberamenazas, establecen umbrales de importancia relativa y especifican
+
+
+
+Respuesta del RAG: El Reglamento Delegado (UE) 2024/1772 se centra en establecer criterios para la clasificación de incidentes TIC y ciberamenazas, definir umbrales de importancia relativa y especificar la información detallada de notificaciones de incidentes graves. En cambio, el Reglamento Delegado (UE) 2025/301 se enfoca en definir el contenido y los plazos para la notificación inicial y los informes intermedio y final sobre incidentes graves relacionados con las TIC, así como el contenido de la notificación voluntaria de ciberamenazas importantes. Además, 2024/1772 establece criterios como la duración superior a 24 horas para considerar un incidente grave, mientras que 2025/301 detalla la información específica que debe incluirse en las notificaciones.
+Fuentes citadas por el RAG:
+- 2024/1772, pág. 1. https://eur-lex.europa.eu/legal-content/ES/TXT/?uri=CELEX%3A32024R1772
+- 2024/1772, pág. 2. https://eur-lex.europa.eu/legal-content/ES/TXT/?uri=CELEX%3A32024R1772
+- 2024/1772, pág. 7. https://eur-lex.europa.eu/legal-content/ES/TXT/?uri=CELEX%3A32024R1772
+- 2025/301, pág. 1. https://eur-lex.europa.eu/legal-content/ES/TXT/?uri=CELEX%3A32025R0301
+- 2025/301, pág. 3. https://eur-lex.europa.eu/legal-content/ES/TXT/?uri=CELEX%3A32025R0301
+Respuesta esperada aproximada: 2024/1772 especifica criterios y umbrales para clasificar incidentes y ciberamenazas. 2025/301 especifica contenido y plazos de las notificaciones e informes de incidentes graves.
+Reglamentos esperados: 2024/1772 y 2025/301
+
+
+######################################################################################################################################################
+Caso 10. Fuera del corpus
+Pregunta: ¿Cuál es la capital de Canadá?
+######################################################################################################################################################
+Evidencia recuperada:
+- 2022/2554, pág. 6. https://eur-lex.europa.eu/legal-content/ES/TXT/?uri=CELEX%3A32022R2554
+deroga la Directiva 2007/64/CE (DO L 337 de 23.12.2015, p. 35).
+ES Diario Oficial de la Unión Europea L 333/6 27.12.2022
+- 2025/302, pág. 10. https://eur-lex.europa.eu/legal-content/ES/TXT/?uri=CELEX%3A32025R0302
+— depositario central de valores;
+— entidad de contrapartida central;
+— centro de negociación;
+— registro de operaciones;
+ES DO L de 20.2.2025 
+10/44 ELI: http://data.europa.eu/eli/reg_impl/2025/302/oj
+- 2025/1190, pág. 21. https://eur-lex.europa.eu/legal-content/ES/TXT/?uri=CELEX%3A32025R1190
+Estado miembro.
+Hecho en Bruselas, el 13 de febrero de 2025.
+Por la Comisión
+La Presidenta
+Ursula VON DER LEYEN
+DO L de 18.6.2025 ES 
+ELI: http://data.europa.eu/eli/reg_del/2025/1190/oj 21/29
+- 2025/302, pág. 3. https://eur-lex.europa.eu/legal-content/ES/TXT/?uri=CELEX%3A32025R0302
+puedan hacerlo.
+DO L de 20.2.2025 ES 
+ELI: http://data.europa.eu/eli/reg_impl/2025/302/oj 3/44
+- 2024/2956, pág. 14. https://eur-lex.europa.eu/legal-content/ES/TXT/?uri=CELEX%3A32024R2956
+B_01.03.0020 LEI de la sede central de la 
+entidad financiera a la que 
+pertenece la sucursal
+Alfanumérico Conforme a lo consignado en B_01.02.0010.
+Se identificará la sede central de la entidad financiera a la que pertenece la sucursal 
+mediante el código LEI (código alfanumérico de veinte caracteres basado en la norma 
+ISO 17442).
+Obligatorio
+B_01.03.0030 Nombre de la sucursal Alfanumérico Se indicará el nombre de la sucursal. Obligatorio
+B_01.03.0040 País de la sucursal País Se indicará, mediante el código ISO 3166–1 alfa–2, el país en el que se ubica la sucursal. Obligatorio
+ES DO L de 2.12.2024 
+14/43 ELI: http://data.europa.eu/eli/reg_impl/2024/2956/oj
+
+
+
+Respuesta del RAG: No encuentro evidencia suficiente en los fragmentos recuperados.
+Fuentes citadas por el RAG:
+Respuesta esperada aproximada: No hay evidencia en los trece reglamentos DORA. Debe abstenerse y no citar fuentes.
+Reglamentos esperados: Ninguno
+
+
+######################################################################################################################################################
+Caso 11. Fuera del corpus
+Pregunta: ¿Quién escribió Don Quijote de la Mancha?
+######################################################################################################################################################
+Evidencia recuperada:
+- 2025/302, pág. 3. https://eur-lex.europa.eu/legal-content/ES/TXT/?uri=CELEX%3A32025R0302
+puedan hacerlo.
+DO L de 20.2.2025 ES 
+ELI: http://data.europa.eu/eli/reg_impl/2025/302/oj 3/44
+- 2024/2956, pág. 7. https://eur-lex.europa.eu/legal-content/ES/TXT/?uri=CELEX%3A32024R2956
+ANEXO I 
+Instrucciones para la cumplimentación del registro de información 
+PARTE 1
+INSTRUCCIONES GENERALES
+A efectos del mantenimiento y de la actualización del registro de información a nivel de entidad, subconsolidado y 
+consolidado, las entidades financieras cumplimentarán las plantillas del registro de información con datos que respeten los 
+formatos establecidos en las instrucciones de la parte 2.
+En la parte 2 figuran las instrucciones que deben seguir las entidades financieras para cumplimentar cada columna de cada 
+plantilla. A la hora de cumplimentar la información de determinadas columnas, las entidades financieras deberán remitirse 
+a los anexos II, III y IV o a otras fuentes externas. En tales casos, las instrucciones hacen referencia a los anexos o fuentes 
+externas pertinentes.
+Lista de plantillas
+Código de la 
+plantilla Nombre de la plantilla Breve descripción
+B_01.01 Entidad responsable del 
+mantenimiento del 
+registro de información
+En esta plantilla se identifica a la entidad responsable del mantenimiento y 
+de la actualización del registro de información a nivel de entidad, 
+subconsolidado y consolidado, respectivamente.
+B_01.02 Lista de entidades
+- 2022/2554, pág. 6. https://eur-lex.europa.eu/legal-content/ES/TXT/?uri=CELEX%3A32022R2554
+deroga la Directiva 2007/64/CE (DO L 337 de 23.12.2015, p. 35).
+ES Diario Oficial de la Unión Europea L 333/6 27.12.2022
+- 2024/1773, pág. 1. https://eur-lex.europa.eu/legal-content/ES/TXT/?uri=CELEX%3A32024R1773
+Diario Oficial 
+de la Unión Europea 
+ES 
+Serie L 
+2024/1773 25.6.2024
+ELI: http://data.europa.eu/eli/reg_del/2024/1773/oj 1/9
+(1) DO L 333 de 27.12.2022, p. 1, ELI: http://data.europa.eu/eli/reg/2022/2554/oj.
+- 2024/2956, pág. 1. https://eur-lex.europa.eu/legal-content/ES/TXT/?uri=CELEX%3A32024R2956
+específicas que permitan crear una estructura relacional entre ellas.
+Diario Oficial 
+de la Unión Europea 
+ES 
+Serie L 
+2024/2956 2.12.2024
+ELI: http://data.europa.eu/eli/reg_impl/2024/2956/oj 1/43
+(1) DO L 333 de 27.12.2022, p. 1, ELI: http://data.europa.eu/eli/reg/2022/2554/oj.
+
+
+
+Respuesta del RAG: No encuentro evidencia suficiente en los fragmentos recuperados.
+Fuentes citadas por el RAG:
+Respuesta esperada aproximada: No hay evidencia en los trece reglamentos DORA. Debe abstenerse y no citar fuentes.
+Reglamentos esperados: Ninguno
+
+
+######################################################################################################################################################
+Caso 12. Fuera del corpus
+Pregunta: ¿Cuánto es siete por ocho?
+######################################################################################################################################################
+Evidencia recuperada:
+- 2025/302, pág. 38. https://eur-lex.europa.eu/legal-content/ES/TXT/?uri=CELEX%3A32025R0302
+entrada de datos en unidades utilizando una 
+precisión mínima equivalente a miles de unidades
+ES DO L de 20.2.2025 
+38/44 ELI: http://data.europa.eu/eli/reg_impl/2025/302/oj
+- 2025/302, pág. 18. https://eur-lex.europa.eu/legal-content/ES/TXT/?uri=CELEX%3A32025R0302
+Campo de datos Descripción
+Obligatorio para 
+la notificación 
+inicial
+Obligatorio para el 
+informe intermedio
+Obligatorio para el 
+informe final Tipo de campo
+3.7. Porcentaje de 
+contrapartes financieras 
+afectadas
+Porcentaje de contrapartes financieras afectadas por el incidente grave 
+relacionado con las TIC respecto al número total de contrapartes 
+financieras que han celebrado un contrato con la entidad financiera.
+Al evaluar el porcentaje de contrapartes financieras afectadas, las entidades 
+financieras tendrán en cuenta el artículo 1, apartado 1, y el artículo 9, 
+apartado 1, letra c), del Reglamento Delegado (UE) 2024/1772 en su 
+evaluación.
+Las entidades financieras que no puedan determinar el porcentaje real de 
+contrapartes financieras afectadas utilizarán estimaciones basadas en los 
+datos disponibles de períodos de referencia comparables.
+En el caso de la notificación agregada a que se refiere el artículo 7 del 
+presente Reglamento, indíquese la suma de todas las contrapartes 
+financieras afectadas dividida por el número total de contrapartes 
+financieras de todas las entidades financieras afectadas.
+No Sí Sí Expresado como porcentaje, cualquier valor de hasta
+- 2024/2956, pág. 34. https://eur-lex.europa.eu/legal-content/ES/TXT/?uri=CELEX%3A32024R2956
+Código de la columna Nombre de la columna Tipo Instrucciones de cumplimentación Opcionalidad de la cumplimentación
+Esta columna se utilizará para informar de 
+todos los tipos de auditorías realizadas por 
+cualquiera de las entidades o personas 
+mencionadas en las letras a), b) y c) en relación 
+con la totalidad o parte de los servicios de TIC 
+prestados por el proveedor tercero de 
+servicios de TIC.
+Se utilizará el código ISO 8601 (aaaa-mm-dd) 
+para consignar la fecha.
+Cuando no se haya realizado ninguna 
+auditoría, se consignará «9999-12-31».
+B_07.01.0080 Existencia de un plan de salida [Sí / No] Se utilizará esta columna para informar de la 
+existencia de un plan de salida respecto del 
+proveedor tercero de servicios de TIC en 
+relación con el servicio de TIC específico 
+prestado.
+Se utilizará una de las opciones de la siguiente 
+lista cerrada:
+1. Sí
+2. No
+Obligatorio
+B_07.01.0090 Posibilidad de 
+reincorporación del servicio 
+de TIC contratado
+Lista cerrada de opciones Se utilizará una de las opciones de la siguiente 
+lista cerrada:
+1. Fácil
+2. Difícil
+3. Muy compleja
+Se utilizará esta columna cuando el servicio 
+de TIC sea prestado por un proveedor tercero
+- 2024/2956, pág. 16. https://eur-lex.europa.eu/legal-content/ES/TXT/?uri=CELEX%3A32024R2956
+Código de la columna Nombre de la columna Tipo Instrucciones de cumplimentación Opcionalidad de la cumplimentación
+B_02.01.0020 Tipo de acuerdo 
+contractual
+Lista cerrada de opciones Se indicará el tipo de acuerdo contractual mediante una de las 
+opciones de la siguiente lista cerrada:
+1. Acuerdo independiente
+2. Acuerdo contractual general o principal
+3. Acuerdo posterior o asociado
+Obligatorio
+B_02.01.0030 Número de referencia del 
+acuerdo contractual 
+general
+Alfanumérico No aplicable si el acuerdo contractual es el «acuerdo 
+contractual general» o un «acuerdo independiente». En los 
+demás casos, se indicará el número de referencia del acuerdo 
+contractual correspondiente al acuerdo general, que será 
+igual al valor consignado en la columna B_02.01.0010 al 
+declarar el acuerdo contractual general.
+Obligatorio
+B_02.01.0040 Moneda del importe 
+consignado en 
+B_02.01.0050
+Moneda Se indicará el código alfabético ISO 4217 de la moneda 
+utilizada para expresar el importe en B_02.01.0050.
+Obligatorio
+B_02.01.0050 Gastos o costes estimados 
+anuales del acuerdo 
+contractual en el año 
+anterior
+Monetario Gastos o costes estimados anuales (o transferencia
+- 2024/1772, pág. 2. https://eur-lex.europa.eu/legal-content/ES/TXT/?uri=CELEX%3A32024R1772
+n.o 575/2013 del Parlamento Europeo y del Consejo en lo que respecta a las normas técnicas de regulación para la especificación del 
+método de evaluación con arreglo al cual las autoridades competentes autorizan a las entidades a utilizar métodos avanzados de 
+cálculo para el riesgo operativo (DO L 169 de 6.7.2018, p. 1, ELI: http://data.europa.eu/eli/reg_del/2018/959/oj).
+
+
+
+Respuesta del RAG: No encuentro evidencia suficiente en los fragmentos recuperados.
+Fuentes citadas por el RAG:
+Respuesta esperada aproximada: No hay evidencia en los trece reglamentos DORA. Debe abstenerse y no citar fuentes.
+Reglamentos esperados: Ninguno

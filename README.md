@@ -17,10 +17,10 @@ python src/rag.py "¿Qué subcriterios establece el Reglamento Delegado (UE) 202
 La evaluación manual reúne doce preguntas, tres de cada tipo: puntual, enumeración, comparación y fuera del corpus. El informe muestra el texto recuperado, la respuesta generada, las fuentes citadas y una respuesta esperada aproximada basada en los reglamentos. La comparación debe revisar el contenido de cada respuesta y de cada cita. Para generar el informe desde la raíz del proyecto:
 
 ```powershell
-python src/prueba_rag.py evaluation/rag_langchain.txt
+python evaluation/tests/prueba_rag.py evaluation/outputs/rag_langchain.txt
 ```
 
-El informe anterior a las mejoras de recuperación está en [rag_antes.txt](evaluation/rag_antes.txt). La versión actual aún requiere ejecutar y revisar las doce preguntas antes de dar por terminada esta fase.
+La prueba breve de recuperación se ejecuta con `python evaluation/tests/prueba_ingest.py`. Los informes anteriores están en `evaluation/outputs/`, incluido [rag_antes.txt](evaluation/outputs/rag_antes.txt). La versión actual aún requiere ejecutar y revisar las doce preguntas antes de dar por terminada esta fase.
 
 ## Stack previsto
 

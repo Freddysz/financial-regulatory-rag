@@ -55,11 +55,11 @@ def answer_from_documents(question: str, documents: list[Document]) -> tuple[str
     client = ChatOllama(
         model=CHAT_MODEL,
         base_url="http://127.0.0.1:11434",
-        client_kwargs={"timeout": 240},
+        client_kwargs={"timeout": 600},
         format=schema,
         num_gpu=0,
         num_ctx=4096,
-        num_predict=768,
+        num_predict=1536,
         temperature=0,
     )
     response = client.invoke([("system", instructions), ("human", prompt)])
