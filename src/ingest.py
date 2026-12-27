@@ -13,13 +13,18 @@ ROOT = Path(__file__).resolve().parents[1]
 PDF_DIR = ROOT / "data" / "pdfs"
 MANIFEST_PATH = ROOT / "sources_manifest.json"
 INDEX_DIR = ROOT / "chroma_db"
-COLLECTION_NAME = "dora_es"
+COLLECTION_NAME = "dora_es_articles"
 EMBEDDING_MODEL = "qwen3-embedding:0.6b"
 BATCH_SIZE = 16
+MAX_SCOPE_CHARS = 18_000
 
 REGULATION_HEADER = re.compile(
     r"\bREGLAMENTO(?: DELEGADO| DE EJECUCIÓN)?\s*\(UE\)\s*(\d{4}/\d+)",
     re.IGNORECASE,
+)
+ARTICLE_HEADING = re.compile(
+    r"^[ \t]*(Artículo[ \t]+\d+|ANEXO(?:[ \t]+[IVXLCDM]+)?)[ \t]*$",
+    re.MULTILINE | re.IGNORECASE,
 )
 
 
@@ -40,6 +45,7 @@ def load_chunks() -> list[Document]:
     for source in sources:
         filename = source["pdf_filename"]
         reader = PdfReader(PDF_DIR / filename)
+        article = 0
 
         for page_number, page in enumerate(reader.pages, start=1):
             text = (page.extract_text() or "").strip()
@@ -60,14 +66,31 @@ def load_chunks() -> list[Document]:
                 "pdf_filename": filename,
             }
 
-            for position, fragment in enumerate(splitter.split_text(text), start=1):
-                chunks.append(
-                    Document(
-                        id=f"{source['celex']}:{page_number}:{position}",
-                        page_content=fragment,
-                        metadata=metadata,
+            # Una página puede continuar un artículo y empezar otro.
+            parts = ARTICLE_HEADING.split(text)
+            sections = [(article, parts[0])]
+            for heading, body in zip(parts[1::2], parts[2::2]):
+                if heading.lower().startswith("artículo"):
+                    article = int(heading.split()[1])
+                else:
+                    article = 0  # El anexo queda fuera del artículo anterior.
+                sections.append((article, f"{heading}\n{body}"))
+
+            position = 0
+            for article_number, section in sections:
+                for fragment in splitter.split_text(section):
+                    position += 1
+                    chunks.append(
+                        Document(
+                            id=f"{source['celex']}:{page_number}:{position}",
+                            page_content=fragment,
+                            metadata={
+                                **metadata,
+                                "article": article_number,
+                                "position": position,
+                            },
+                        )
                     )
-                )
 
     return chunks
 
@@ -97,9 +120,16 @@ def search_index(question: str, k: int = 5) -> list[Document]:
     if k < 1:
         raise ValueError("k debe ser positivo.")
 
+    search_question = re.sub(
+        r"artículo (\d+)\.(\d+)",
+        r"artículo \1, apartado \2",
+        question,
+        flags=re.IGNORECASE,
+    )
+
     query = (
         "Instruct: Recupera fragmentos de normativa DORA que respondan a la pregunta.\n"
-        f"Query: {question}"
+        f"Query: {search_question}"
     )
     index = open_index()
 
@@ -107,6 +137,39 @@ def search_index(question: str, k: int = 5) -> list[Document]:
     regulations = list(dict.fromkeys(re.findall(r"\b\d{4}/\d+\b", question)))
     if not regulations:
         return index.similarity_search(query, k=k)
+
+    if len(regulations) == 1:
+        regulation_filter = {"regulation": regulations[0]}
+        article = re.search(r"\bartículo\s+(\d+)", question, re.IGNORECASE)
+
+        # Acota al artículo citado o al articulado de la norma.
+        if article:
+            scope_filter = {
+                "$and": [regulation_filter, {"article": int(article.group(1))}]
+            }
+        else:
+            scope_filter = {"$and": [regulation_filter, {"article": {"$gt": 0}}]}
+
+        rows = index.get(where=scope_filter, include=["documents", "metadatas"])
+        texts = rows["documents"]
+        if texts and sum(len(text) for text in texts) <= MAX_SCOPE_CHARS:
+            documents = [
+                Document(id=doc_id, page_content=text, metadata=metadata)
+                for doc_id, text, metadata in zip(
+                    rows["ids"], texts, rows["metadatas"]
+                )
+            ]
+            return sorted(
+                documents,
+                key=lambda doc: (doc.metadata["page"], doc.metadata["position"]),
+            )
+
+        # Si el ámbito es demasiado largo, recupera los k fragmentos más relevantes.
+        return index.similarity_search(
+            query,
+            k=k,
+            filter=scope_filter if article else regulation_filter,
+        )
 
     # Si hay varias referencias, busca en cada norma para que puedan aportar contexto.
     per_regulation, extra = divmod(k, len(regulations))

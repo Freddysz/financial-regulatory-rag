@@ -1,0 +1,7 @@
+Modelo: hf.co/Qwen/Qwen3-4B-GGUF:Q4_K_M
+k: 5
+
+
+######################################################################################################################################################
+Caso 1. Puntual
+Pregunta: Según el Reglamento (UE) 2022/2554, ¿en qué plazo se adopta y notifica la decisión sobre la solicitud voluntaria de designación de un proveedor TIC esencial?

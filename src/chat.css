@@ -1,0 +1,86 @@
+.st-key-cover {
+    max-width: 46rem;
+    margin: clamp(1rem, 8vh, 5rem) auto 0;
+    padding: clamp(1.25rem, 4vw, 3rem);
+    border: 1px solid #dfe8f5;
+    border-radius: 1.25rem;
+    background: linear-gradient(175deg, #ecf4ff 0%, #fff 62%);
+}
+
+.st-key-cover img {
+    border-radius: 1rem;
+    box-shadow: 0 0.4rem 1.25rem #09235e26;
+}
+
+.dora-intro {
+    text-align: center;
+}
+
+.dora-intro h1 {
+    margin: 0 0 0.9rem;
+    padding: 0;
+    color: #0c2d65;
+    font-size: clamp(2.1rem, 5vw, 3.4rem);
+    line-height: 1.1;
+    letter-spacing: -0.045em;
+}
+
+.dora-intro p {
+    max-width: 36rem;
+    margin: 0 auto;
+    color: #3e5371;
+}
+
+.dora-intro .dora-invitation {
+    margin-top: 1.15rem;
+    color: #0c2d65;
+    font-weight: 650;
+}
+
+.st-key-cover button {
+    min-height: 2.8rem;
+}
+
+.st-key-chat-page,
+[data-testid="stChatInput"] {
+    max-width: 49rem;
+    margin-inline: auto;
+}
+
+.st-key-chat-page h1 {
+    padding-bottom: 0.4rem;
+    color: #0c2d65;
+    font-size: clamp(1.65rem, 4vw, 2.2rem);
+    letter-spacing: -0.035em;
+}
+
+.st-key-chat-page [data-testid="stChatMessage"] {
+    margin-bottom: 0.15rem;
+    border-radius: 0.75rem;
+}
+
+.st-key-chat-page [data-testid="stChatMessage"]:has([aria-label="Chat message from user"]) {
+    background: #eaf2fe;
+}
+
+.st-key-chat-page [data-testid="stChatMessage"]:has([aria-label="Chat message from assistant"]) {
+    border-left: 2px solid #edc34f;
+    background: #fff;
+}
+
+.st-key-chat-page [data-testid="stText"],
+.st-key-chat-page [data-testid="stText"] pre {
+    white-space: pre-wrap;
+    overflow-wrap: anywhere;
+}
+
+.st-key-examples button {
+    justify-content: flex-start;
+    border-color: #cbd9ee;
+    background: #fff;
+    text-align: left;
+}
+
+.st-key-examples button:hover {
+    background: #e7f0ff;
+}

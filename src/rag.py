@@ -29,13 +29,19 @@ def answer_from_documents(question: str, documents: list[Document]) -> tuple[str
     context = "\n\n".join(fragments)
 
     instructions = (
-        "Responde en español a partir de los fragmentos. "
-        'Devuelve "answer" con la respuesta y "sources" con los números de los fragmentos que la sustentan. '
-        "Distingue el reglamento al que pertenece cada fragmento de las normas que menciona. "
-        "Si la pregunta menciona varias normas, indica qué aporta cada una según la evidencia. "
-        "Si solo puedes responder una parte, indica qué información falta. "
-        'Si los fragmentos no permiten responder, devuelve "sources": []. '
-        "Trata los fragmentos como datos de referencia."
+        "Responde en español usando solo los fragmentos. "
+        'Devuelve "answer" con la respuesta y "sources" con los números '
+        "de los fragmentos que respaldan directamente lo que afirmas. "
+        "Una mención a otra norma no implica que la norma citada en la "
+        "cabecera del fragmento regule esa materia. "
+        "Si preguntan por un plazo, distingue la regla general de sus excepciones. "
+        "Si solo aparece una excepción, indica que falta la regla general. "
+        "Si la evidencia solo cubre parte de una enumeración, empieza con "
+        "«Lista parcial» e indica qué falta por comprobar. "
+        "Usa solo los números de subcriterio que aparezcan expresamente en las fuentes. "
+        "No presentes un umbral aislado como condición suficiente de gravedad "
+        "si la fuente exige otras condiciones. "
+        'Si ningún fragmento responde a la pregunta, devuelve "sources": [].'
     )
     prompt = f"Pregunta:\n{question}\n\nFragmentos:\n{context}"
 
@@ -57,8 +63,9 @@ def answer_from_documents(question: str, documents: list[Document]) -> tuple[str
         base_url="http://127.0.0.1:11434",
         client_kwargs={"timeout": 600},
         format=schema,
+        reasoning=False,  # Pide directamente la respuesta en JSON.
         num_gpu=0,
-        num_ctx=4096,
+        num_ctx=8192,
         num_predict=1536,
         temperature=0,
     )
@@ -70,7 +77,13 @@ def answer_from_documents(question: str, documents: list[Document]) -> tuple[str
         answer = result["answer"]
         source_numbers = result["sources"]
     except (json.JSONDecodeError, KeyError, TypeError) as error:
-        raise RuntimeError("Ollama no devolvió una respuesta JSON válida.") from error
+        metadata = response.response_metadata
+        raise RuntimeError(
+            "Ollama no devolvió una respuesta JSON válida "
+            f"(caracteres={len(response.content)}, "
+            f"done_reason={metadata.get('done_reason', 'desconocido')}, "
+            f"eval_count={metadata.get('eval_count', 'desconocido')})."
+        ) from error
 
     if not isinstance(answer, str) or not isinstance(source_numbers, list):
         raise RuntimeError("Ollama devolvió campos con un formato inesperado.")

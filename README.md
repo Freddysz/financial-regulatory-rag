@@ -6,7 +6,7 @@ Proyecto de portfolio para desarrollar un asistente local de consulta en españo
 
 El entorno Conda `dora-rag` está preparado en Windows con Python 3.11. Ollama ejecuta localmente el modelo de chat Qwen3-4B y el modelo de embeddings Qwen3-Embedding-0.6B. La fase de RAG tradicional está en evaluación.
 
-El índice de Chroma contiene 1127 fragmentos de 13 reglamentos. `ingest.py` utiliza `OllamaEmbeddings` y `rag.py` utiliza `ChatOllama`, ambos de `langchain-ollama`. Ollama sigue ejecutándose como servidor local. Cuando la pregunta incluye un número de reglamento, Chroma filtra por ese metadato. Si incluye varios, reparte los fragmentos solicitados entre ellos. El modelo recibe los fragmentos recuperados y devuelve una respuesta con los números de sus fuentes. La búsqueda de listas largas puede omitir elementos porque utiliza los primeros `k` fragmentos recuperados.
+`ingest.py` utiliza `OllamaEmbeddings` y `rag.py` utiliza `ChatOllama`, ambos de `langchain-ollama`. La versión v5 indexa los 13 reglamentos en la colección `dora_es_articles` del directorio `chroma_db`. Cuando la consulta cita un artículo de una sola norma, recupera sus fragmentos en orden si caben en el límite de contexto. Si cita una norma breve sin artículo, intenta recuperar su articulado. Para ámbitos más extensos usa similitud vectorial. Si la pregunta incluye varias normas, reparte la recuperación entre ellas. La colección `dora_es` se conserva durante la comparación con v4.
 
 Desde la raíz del proyecto, con el entorno activo y Ollama en ejecución:
 
@@ -17,10 +17,21 @@ python src/rag.py "¿Qué subcriterios establece el Reglamento Delegado (UE) 202
 La evaluación manual reúne doce preguntas, tres de cada tipo: puntual, enumeración, comparación y fuera del corpus. El informe muestra el texto recuperado, la respuesta generada, las fuentes citadas y una respuesta esperada aproximada basada en los reglamentos. La comparación debe revisar el contenido de cada respuesta y de cada cita. Para generar el informe desde la raíz del proyecto:
 
 ```powershell
-python evaluation/tests/prueba_rag.py evaluation/outputs/rag_langchain.txt
+python src/ingest.py
+python evaluation/tests/test_rag.py evaluation/outputs/rag_v5.txt
 ```
 
-La prueba breve de recuperación se ejecuta con `python evaluation/tests/prueba_ingest.py`. Los informes anteriores están en `evaluation/outputs/`, incluido [rag_antes.txt](evaluation/outputs/rag_antes.txt). La versión actual aún requiere ejecutar y revisar las doce preguntas antes de dar por terminada esta fase.
+La prueba breve de recuperación se ejecuta con `python evaluation/tests/test_ingest.py`. Los informes anteriores están en `evaluation/outputs/`. La versión v5 requiere revisar sus doce respuestas y citas antes de dar por terminada esta fase.
+
+## Chat local
+
+Con el entorno `dora-rag` activo, Ollama en ejecución y la indexación terminada, abre **Asistente DORA** desde la raíz del proyecto.
+
+```powershell
+python -m streamlit run src/chat.py --server.address 127.0.0.1
+```
+
+La portada y la barra lateral permiten abrir los dos modos. **RAG clásico** usa el mismo motor que la línea de comandos. Cada pregunta se procesa de forma independiente y el historial dura lo que dura la sesión. En **Evidencia**, debajo de cada respuesta con fuentes, puedes leer los pasajes citados y abrir la norma en EUR-Lex. **RAG agéntico** abre su propia pantalla y muestra «No disponible» hasta la fase con LangGraph.
 
 ## Stack previsto
 
