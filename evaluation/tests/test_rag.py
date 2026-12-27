@@ -2,6 +2,7 @@
 
 import argparse
 import sys
+import time
 from pathlib import Path
 
 # Permite ejecutar este archivo por ruta desde la raíz del proyecto.
@@ -114,6 +115,7 @@ def main() -> None:
     parser = argparse.ArgumentParser(description="Guarda doce consultas para comparar manualmente.")
     parser.add_argument("output", type=Path, help="Archivo de texto para el informe")
     output = parser.parse_args().output
+    start = time.perf_counter()
 
     with output.open("w", encoding="utf-8") as report:
         print(f"Modelo: {CHAT_MODEL}\nk: {K}", file=report)
@@ -139,7 +141,12 @@ def main() -> None:
             print(f"Respuesta esperada aproximada: {expected}", file=report)
             print(f"Reglamentos esperados: {regulations}", file=report, flush=True)
 
+        elapsed = time.perf_counter() - start
+        timing = f"Tiempo total: {elapsed:.2f} s ({elapsed / 60:.2f} min)"
+        print(f"\n{timing}", file=report)
+
     print(f"Informe: {output}")
+    print(timing)
 
 
 if __name__ == "__main__":

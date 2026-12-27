@@ -6,7 +6,9 @@ import streamlit as st
 from rag import answer_question, page_reference
 
 
-LOGO = Path(__file__).resolve().parents[1] / "images" / "dora_logo.png"
+IMAGES = Path(__file__).resolve().parents[1] / "images"
+LOGO = IMAGES / "dora_logo.png"
+EU_FLAG = IMAGES / "ue_flag.jpg"
 
 # Ambos modos comparten el contrato: pregunta -> respuesta y fuentes.
 MODES = {
@@ -14,8 +16,8 @@ MODES = {
     "RAG agéntico": None,
 }
 EXAMPLES = (
-    "Según el Reglamento 2025/301, ¿cuándo debe presentarse la notificación inicial "
-    "de un incidente grave relacionado con las TIC?",
+    "Según el Reglamento Delegado (UE) 2025/301, ¿cuándo debe presentarse "
+    "la notificación inicial de un incidente grave relacionado con las TIC?",
     "¿Qué criterios se usan para designar a un proveedor TIC esencial según el "
     "artículo 31.2 del Reglamento 2022/2554?",
 )
@@ -58,6 +60,58 @@ def show_home() -> None:
             mode_button("RAG clásico", "cover", primary=True)
         with agentic:
             mode_button("RAG agéntico", "cover")
+    show_dora_details()
+
+
+def show_dora_details() -> None:
+    with st.container(key="dora-details"):
+        st.markdown(
+            """
+            ## Conoce más acerca de DORA
+
+            La resiliencia operativa digital es la capacidad de una entidad financiera para
+            mantener y recuperar sus servicios ante una interrupción tecnológica. DORA establece
+            un marco común en la UE para gestionar los riesgos de las tecnologías de la información
+            y la comunicación (TIC), notificar incidentes, probar los planes de recuperación y
+            gestionar la dependencia de proveedores tecnológicos.
+
+            ### Cómo se relacionan los 13 reglamentos
+
+            El **Reglamento (UE) 2022/2554** es la norma principal. Define a quién se aplica DORA,
+            las obligaciones generales y qué aspectos puede concretar la Comisión Europea.
+            Los otros **12 reglamentos** desarrollan ese marco. **Diez reglamentos delegados**
+            completan requisitos técnicos, como criterios y plazos, y **dos reglamentos de ejecución**
+            establecen plantillas y procedimientos comunes.
+
+            - **Gestión del riesgo TIC.** El **2024/1774** detalla las políticas, herramientas y
+              procesos de gestión del riesgo, incluido el marco simplificado.
+            - **Incidentes.** El **2024/1772** fija criterios y umbrales de clasificación. El
+              **2025/301** indica qué se notifica y en qué plazos. El **2025/302** establece
+              los formularios, plantillas y procedimientos de notificación.
+            - **Pruebas de resiliencia.** El **2025/1190** concreta qué entidades deben realizar
+              pruebas avanzadas basadas en amenazas y cómo se organizan.
+            - **Contratos y subcontratación TIC.** El **2024/1773** desarrolla la política contractual,
+              el **2024/2956** fija las plantillas para el registro de acuerdos y el **2025/532**
+              detalla qué se debe evaluar cuando se subcontratan servicios que sustentan funciones
+              esenciales o importantes.
+            - **Supervisión de proveedores esenciales.** El **2024/1502** desarrolla los criterios
+              de designación, el **2024/1505** regula las tasas, el **2025/295** armoniza las
+              actividades de supervisión y el **2025/420** regula los equipos conjuntos de examinadores.
+
+            Por ejemplo, el artículo 19 de DORA establece la obligación de notificar incidentes graves.
+            Si quieres saber **cuándo** se notifica, consulta el **2025/301**. Si buscas el **formulario**,
+            consulta el **2025/302** y sus anexos.
+
+            [Reglamento DORA en EUR-Lex](https://eur-lex.europa.eu/eli/reg/2022/2554/oj?locale=es) ·
+            [Normas de desarrollo en la Comisión Europea](https://finance.ec.europa.eu/regulation-and-supervision/financial-services-legislation/implementing-and-delegated-acts/digital-operational-resilience-regulation_en)
+            """
+        )
+        st.divider()
+        st.caption(
+            "Asistente DORA es un proyecto académico personal de Juan Freddy Serrano, con fines "
+            "educativos y sin afiliación con la Unión Europea. Para decisiones jurídicas, consulta "
+            "la normativa oficial vigente y, si procede, recurre a asesoramiento profesional."
+        )
 
 
 def show_evidence(sources: list) -> None:
@@ -88,7 +142,7 @@ def show_chat(mode: str, turns: list) -> None:
     with conversation:
         st.title(f"Chat con {mode}")
         if ask is None:
-            st.info("No disponible. El RAG agéntico se incorporará en la fase con LangGraph.")
+            st.info("No disponible. El RAG agéntico se encuentra en fase de desarrollo")
         else:
             with st.container(key="examples"):
                 st.markdown("**Ejemplos de consultas**")
@@ -141,6 +195,7 @@ def main() -> None:
     turns = conversations.setdefault(view, []) if view in MODES else []
 
     with st.sidebar:
+        st.image(EU_FLAG, width=64)
         st.markdown("### DORA")
         st.button(
             "Inicio", icon=":material/home:", width="stretch", on_click=open_view, args=("Inicio",)

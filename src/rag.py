@@ -32,6 +32,11 @@ def answer_from_documents(question: str, documents: list[Document]) -> tuple[str
         "Responde en español usando solo los fragmentos. "
         'Devuelve "answer" con la respuesta y "sources" con los números '
         "de los fragmentos que respaldan directamente lo que afirmas. "
+        "Antes de responder, comprueba que al menos un fragmento aporta información "
+        "que responde directamente a la pregunta. Un encabezado o una mención no bastan. "
+        "Si falta ese respaldo, devuelve exactamente este JSON, sin completar la respuesta "
+        "con conocimientos externos:\n"
+        f'{{"answer": "{NO_EVIDENCE}", "sources": []}}\n'
         "Una mención a otra norma no implica que la norma citada en la "
         "cabecera del fragmento regule esa materia. "
         "Si preguntan por un plazo, distingue la regla general de sus excepciones. "
@@ -40,8 +45,7 @@ def answer_from_documents(question: str, documents: list[Document]) -> tuple[str
         "«Lista parcial» e indica qué falta por comprobar. "
         "Usa solo los números de subcriterio que aparezcan expresamente en las fuentes. "
         "No presentes un umbral aislado como condición suficiente de gravedad "
-        "si la fuente exige otras condiciones. "
-        'Si ningún fragmento responde a la pregunta, devuelve "sources": [].'
+        "si la fuente exige otras condiciones."
     )
     prompt = f"Pregunta:\n{question}\n\nFragmentos:\n{context}"
 

@@ -4,9 +4,9 @@ Proyecto de portfolio para desarrollar un asistente local de consulta en españo
 
 ## Estado
 
-El entorno Conda `dora-rag` está preparado en Windows con Python 3.11. Ollama ejecuta localmente el modelo de chat Qwen3-4B y el modelo de embeddings Qwen3-Embedding-0.6B. La fase de RAG tradicional está en evaluación.
+El entorno Conda `dora-rag` está preparado en Windows con Python 3.11. Ollama ejecuta localmente el modelo de chat Qwen3-4B y el modelo de embeddings Qwen3-Embedding-0.6B. La fase del RAG clásico está cerrada para el alcance del proyecto. La versión v6 sirve de referencia para la futura evaluación del RAG agéntico.
 
-`ingest.py` utiliza `OllamaEmbeddings` y `rag.py` utiliza `ChatOllama`, ambos de `langchain-ollama`. La versión v5 indexa los 13 reglamentos en la colección `dora_es_articles` del directorio `chroma_db`. Cuando la consulta cita un artículo de una sola norma, recupera sus fragmentos en orden si caben en el límite de contexto. Si cita una norma breve sin artículo, intenta recuperar su articulado. Para ámbitos más extensos usa similitud vectorial. Si la pregunta incluye varias normas, reparte la recuperación entre ellas. La colección `dora_es` se conserva durante la comparación con v4.
+`ingest.py` utiliza `OllamaEmbeddings` y `rag.py` utiliza `ChatOllama`, ambos de `langchain-ollama`. El RAG clásico usa los 13 reglamentos indexados en la colección `dora_es_articles` del directorio `chroma_db`. Cuando la consulta cita un artículo de una sola norma, recupera sus fragmentos en orden si caben en el límite de contexto. Si cita una norma breve sin artículo, intenta recuperar su articulado. Para ámbitos más extensos usa similitud vectorial. Si la pregunta incluye varias normas, reparte la recuperación entre ellas.
 
 Desde la raíz del proyecto, con el entorno activo y Ollama en ejecución:
 
@@ -18,10 +18,10 @@ La evaluación manual reúne doce preguntas, tres de cada tipo: puntual, enumera
 
 ```powershell
 python src/ingest.py
-python evaluation/tests/test_rag.py evaluation/outputs/rag_v5.txt
+python evaluation/tests/test_rag.py evaluation/outputs/rag_nueva_evaluacion.txt
 ```
 
-La prueba breve de recuperación se ejecuta con `python evaluation/tests/test_ingest.py`. Los informes anteriores están en `evaluation/outputs/`. La versión v5 requiere revisar sus doce respuestas y citas antes de dar por terminada esta fase.
+La prueba breve de recuperación se ejecuta con `python evaluation/tests/test_ingest.py`. El [informe de referencia v6](evaluation/outputs/rag_v6.txt) contiene las doce respuestas. En los tres casos fuera del corpus, el RAG se abstuvo y dejó vacía la lista de fuentes. Quedan como casos de comparación el plazo incorrecto del informe intermedio y la mezcla de fases en la enumeración de subcriterios.
 
 ## Chat local
 
